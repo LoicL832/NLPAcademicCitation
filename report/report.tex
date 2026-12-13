@@ -1,0 +1,185 @@
+\documentclass[10pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2cm]{geometry}
+\usepackage{booktabs,tabularx,array,enumitem}
+\usepackage[hidelinks]{hyperref}
+\newcolumntype{L}{>{\raggedright\arraybackslash}X}
+\setlist{nosep,leftmargin=*}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{4pt}
+\title{TD 1: Keyphrase extraction}
+\author{Lohann Colle and Loïc Lamour}
+\date{}
+
+\begin{document}
+\maketitle
+
+\section{Dataset}
+We worked on citeulike180: scientific papers, with the tags CiteULike users gave them as reference. Our sample is 69 papers out of 183 (seed 69), including the 5 papers of our gold set. A paper has about 4,676 words and 17.1 tags on average.
+
+Only 59.9\% of the tags are in the text as is. We also predict 10 keyphrases for about 17 tags, so even a perfect extractive method can't go over about 0.65 F1@10 in exact match.
+
+\section{Hypotheses}
+H10 and H11 were added after the extraction. The results are in section~\ref{sec:verdicts}.
+
+\begin{small}
+\begin{tabularx}{\textwidth}{@{}l>{\hsize=.75\hsize}L>{\hsize=1.25\hsize}L@{}}
+\toprule
+& Hypothesis & Why we thought so \\
+\midrule
+H1 & TF-IDF is best on ROUGE-1 & Papers are long and repeat their key terms \\
+H2 & KeyBERT is best on BERTScore, but bad on ROUGE-1 & It picks phrases close to the meaning of the paper, and only BERTScore forgives related phrases \\
+H3 & TextRank is 2nd on ROUGE-1, last on BERTScore & Central words are often on topic, but without IDF the generic ones get through \\
+H4 & TF-IDF is worse on shorter papers & Less repetition, so frequency says less \\
+H5 & TextRank is worse on longer papers & Generic words get more neighbours, so they get more central \\
+H6 & KeyBERT is worse on longer papers & It only reads the first 256 tokens \\
+H7 & KeyBERT is the slowest, by 2 to 5x & It embeds every candidate phrase \\
+H8 & The best exact match F1@10 is around 0.3 & Many tags to hit, but 78\% are one word, and a longer phrase counts for nothing \\
+H9 & Exact match $<$ ROUGE-1 $<$ BERTScore & Each metric forgives more than the one before \\
+H10 & TF-IDF is the most affected by the \textit{Science} headers and footers & They are repeated on every page \\
+H11 & BERTScore links frequent acronyms to their long form, but not rare ones & The model has seen the frequent ones much more often \\
+\bottomrule
+\end{tabularx}
+\end{small}
+
+\section{Gold set and agreement}
+We each picked 5 keyphrases for 5 papers, alone and before looking at the tags (see appendix~\ref{app:annotations}).
+
+\begin{center}
+\begin{tabular}{@{}lcc@{}}
+\toprule
+& Exact match & Variants accepted by hand \\
+\midrule
+A and B & 0/25 (0\%) & 4/25 (16\%) \\
+A and the tags & 6/25 (24\%) & 10/25 (40\%) \\
+B and the tags & 6/25 (24\%) & 12/25 (48\%) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The main cause of disagreement is the \textbf{point of view}: A picked specific concepts (\textit{feedforward loop}), B picked broader words (\textit{biology}). Then comes \textbf{granularity}, like \textit{network} and \textit{regulation networks}. \textbf{Synonyms} are rare: only \textit{subgraphs} and \textit{motifs}, and they aren't perfect synonyms.
+
+Nobody is really right. The tags aren't the truth either: they show what was useful to some users to find a paper again. Some say nothing about the content (\textit{printed}, \textit{2002}), and some are the same idea written differently (\textit{sysbio}, \textit{systems biology}).
+
+We didn't agree on rules before annotating. Next time we would use: 1 to 3 words, a noun with its adjective if needed, singular, and the specific term over the general one.
+
+\section{Results}
+We ran TF-IDF and TextRank with PKE, and KeyBERT with its default model. We limited TF-IDF and KeyBERT to 1 or 2 words, which covers 97.3\% of the tags. TextRank has no maximum length to set.
+
+\begin{center}\small
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+& \multicolumn{4}{c}{Whole sample (69 papers, tags)} & \multicolumn{3}{c}{Gold set (5 papers, our annotations)} \\
+\cmidrule(lr){2-5}\cmidrule(l){6-8}
+& Exact F1 & ROUGE-1 F1 & BERTScore F1 & s/paper & Exact F1 & ROUGE-1 F1 & BERTScore F1 \\
+\midrule
+TF-IDF & \textbf{0.129} & 0.160 & \textbf{0.859} & 0.502 & \textbf{0.260} & \textbf{0.375} & \textbf{0.895} \\
+TextRank & 0.005 & 0.127 & 0.803 & \textbf{0.453} & 0.040 & 0.168 & 0.837 \\
+KeyBERT & 0.022 & \textbf{0.203} & 0.848 & 1.255 & 0.040 & 0.224 & 0.864 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The times are on CPU, without loading the models or the 36.5 s needed once to build the IDF counts.
+
+The metrics don't give the same ranking. TF-IDF is first on exact match and BERTScore, KeyBERT is first on ROUGE-1, and TextRank is last on all three. On the gold set TF-IDF is first everywhere, but it's only 5 papers.
+
+\section{Error analysis}
+\subsection{Categories}
+We labelled 20 errors per method: 10 wrong predictions and 10 missed tags, drawn with the same seed.
+
+\begin{small}
+\begin{tabularx}{\textwidth}{@{}lcccLll@{}}
+\toprule
+Category & TF-IDF & TextRank & KeyBERT & Example & ROUGE-1 & BERTScore \\
+\midrule
+Boundary & 0 & 8 & 2 & \textit{ci error bars}, tags \textit{error} and \textit{bars} & forgives & forgives \\
+Too generic & 5 & 2 & 2 & \textit{average network properties} & forgives & forgives \\
+Preprocessing noise & 4 & 4 & 4 & \textit{si fig} & penalises & penalises \\
+Absent from text & 3 & 3 & 2 & \textit{linguistics} missed & penalises & penalises \\
+Variant & 2 & 2 & 2 & \textit{network motif} / \textit{network motifs} & penalises & forgives \\
+Redundancy & 2 & 0 & 3 & \textit{liquid}, \textit{liquid volume}, \textit{volume} & penalises & forgives \\
+Artificial phrase & 0 & 0 & 4 & \textit{genetics bioinformatics} & penalises & penalises \\
+Method miss & 2 & 0 & 0 & \textit{speciation}, 14 times in the text & penalises & penalises \\
+Reference error & 0 & 1 & 1 & \textit{polymorhpism}, typo in the tag & penalises & forgives \\
+Valid but not tagged & 1 & 0 & 0 & \textit{brca1} & penalises & penalises \\
+Too specific & 1 & 0 & 0 & \textit{sh4} & penalises & penalises \\
+\bottomrule
+\end{tabularx}
+\end{small}
+
+Exact match penalises all of them.
+
+TextRank mostly makes boundary errors, because its phrases are too long. TF-IDF mostly has trouble with generic words. KeyBERT joins words that aren't next to each other in the text, which gives artificial phrases. With 20 errors per method, only the big differences mean something.
+
+An error isn't always an error. Variants, tags absent from the text, typos in the tags and valid keyphrases that nobody tagged aren't the method's fault.
+
+Some cases stay contradictory, and we didn't settle them:
+\begin{itemize}
+\item \textbf{Boundary and redundancy:} we called them ``partly'' an error and a ``minor'' error one by one, but we counted them as not real errors in our summary.
+\item \textbf{The missed tag \textit{error}} (TextRank, paper 1272533): we labelled it as a reference error, but we also use it as an example of boundary error, since TextRank predicted \textit{ci error bars}.
+\end{itemize}
+
+\subsection{Back to the hypotheses}\label{sec:verdicts}
+\begin{itemize}
+\item \textbf{H1 refuted, H2 refuted.} It's the opposite: KeyBERT wins ROUGE-1 and TF-IDF wins BERTScore. KeyBERT's two-word phrases often contain the tag, so ROUGE-1 counts the word. TF-IDF's picks are closer to the tags as written, which helps it on BERTScore.
+\item \textbf{H3 refuted.} TextRank is last on both. Its phrases are too long, about 5 words, so they bring many words that aren't in the tags.
+\item \textbf{H4 confirmed, H5 and H6 refuted.} From the shortest to the longest third of the papers, ROUGE-1 goes from 0.157 to 0.198 for TF-IDF, 0.127 to 0.148 for TextRank and 0.199 to 0.238 for KeyBERT. All three do better on long papers, so frequency may not be the reason for H4.
+\item \textbf{H7 depends on the machine.} KeyBERT was the slowest on Loïc's CPU (2.5x), but TF-IDF was slightly slower on the GPU laptop (1.350 s per paper against 1.196 s).
+\item \textbf{H8 refuted.} The best is 0.129, far below 0.3. Generic keyphrases and preprocessing noise explain a good part of it.
+\item \textbf{H9 confirmed}, but the test wasn't great: BERTScore is always between 0.80 and 0.86 here, so it had to be above.
+\item \textbf{H10 undecidable.} Our two counts don't point to the same method. TextRank has the most keyphrases coming from the headers and footers (0.18 per paper). KeyBERT changes the most when we remove them (8.59 keyphrases out of 10). TF-IDF is actually the least affected, because the IDF of these words is low.
+\item \textbf{H11 refuted.} BERTScore linked 0 of the 5 frequent acronyms and 0 of the 6 others. A list of tags gives it no context.
+\end{itemize}
+
+\section{Reflection questions}
+\textbf{1. Why does the best method work better here?}
+TF-IDF wins on exact match and BERTScore because our papers are long and repeat their key terms. On short abstracts like Inspec, we don't think it would stay first.
+
+\textbf{2. Do ROUGE and BERTScore agree?}
+No. KeyBERT is first on ROUGE-1 and TF-IDF on BERTScore. We trust BERTScore more because it forgives variants, like we would.
+
+\textbf{3. What does a score of 0.3 mean?}
+We only agreed on 16\% ourselves, so 0.3 is comparatively good. The max is about 0.65, so 0.3 is close to 50\% of what's possible. That would be a good score on this dataset, and our best method is still far from it (0.129).
+
+\textbf{4. 10 million documents per day?}
+TF-IDF for everything. At 0.5 s per paper, that's about 58 processes in parallel, against 145 for KeyBERT. What we sacrifice is synonyms and meaning, so for the most viewed documents we would also run KeyBERT.
+
+\textbf{5. Documents and keyphrases as a knowledge graph?}
+Papers, authors and keyphrases are nodes. Keyphrases are \texttt{skos:Concept}, and a paper is linked to them with \texttt{dcterms:subject} and to its authors with \texttt{dcterms:creator}. \textit{Sysbio} and \textit{systems biology} become one concept with two labels (\texttt{skos:prefLabel} and \texttt{skos:altLabel}), which a simple list can't do.
+
+\clearpage
+\appendix
+\section{Manual annotations}\label{app:annotations}
+\begin{small}
+\begin{tabularx}{\textwidth}{@{}lLL@{}}
+\toprule
+Paper & Annotator A & Annotator B \\
+\midrule
+43 & reverse engineering; fragility; robustness; protocols; modularity & biology; technology; complexity; molecular; control \\
+44 & complex networks; nonlinear dynamics; dynamical systems; coupling architecture; graph theory & nodes; nervous system; synchronization; small-world networks; transmission \\
+99 & small-world networks; clustering; lattices; dynamics; six degrees of separation & k nearest neighbours; infectious; graphs; social networks; random graphs \\
+101 & network; feedforward loop; randomized; subgraphs; food webs & motifs; detection; connections; nodes; regulation networks \\
+248 & systems biology; bifurcation analysis; design principles; simulation; modularity & structure; cellular; system; organism; interact \\
+\bottomrule
+\end{tabularx}
+\end{small}
+
+\section{AI usage}
+\begin{small}
+\begin{tabularx}{\textwidth}{@{}>{\raggedright\arraybackslash}p{2.6cm}>{\raggedright\arraybackslash}p{2.6cm}LL@{}}
+\toprule
+Tool & Part & What for, and why & How we checked \\
+\midrule
+Claude Code (Claude Opus 5.5) & Notebook, part 5 & Finding inconsistencies and small text fixes, faster than rereading everything & Changes compared with the notebook outputs \\
+Claude Code (Claude Opus 5.5) & H1 to H7 verdicts, reflection questions & Suggesting wordings from our results & We chose between the versions and changed some \\
+Claude Code (Claude Opus 5.5) & Report & Writing it in \LaTeX{} from our notebook and our answers & Numbers compared with the notebook outputs \\
+\bottomrule
+\end{tabularx}
+\end{small}
+
+\textbf{Main prompt:} ``if you have questions ask me between versions of sentences which i prefer, to answer the questions, then use latex to write the report, keep it simple''. We kept most of the versions we picked, and changed the answers to reflection questions 3 and 4.
+
+\end{document}
