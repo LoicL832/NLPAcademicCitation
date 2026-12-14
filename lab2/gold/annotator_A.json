@@ -1,0 +1,35 @@
+{
+  "annotator": "A",
+  "entities": [
+    {
+      "paragraph": 1,
+      "mention": "",
+      "occurrence": 1,
+      "type": "",
+      "entity": "",
+      "uri": ""
+    },
+    {
+      "paragraph": 3,
+      "mention": "",
+      "occurrence": 1,
+      "type": "",
+      "entity": "",
+      "uri": ""
+    }
+  ],
+  "triplets": [
+    {
+      "paragraph": 1,
+      "subject": "",
+      "relation": "",
+      "object": ""
+    },
+    {
+      "paragraph": 3,
+      "subject": "",
+      "relation": "",
+      "object": ""
+    }
+  ]
+}
