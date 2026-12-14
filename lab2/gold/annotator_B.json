@@ -1,35 +1,349 @@
 {
   "annotator": "B",
+  "notes": [
+    "Paragraph 1: \"English Canadian\" not annotated. It is a nationality, and no relation in the closed list covers it. Hesitation to discuss at the merge.",
+    "Paragraph 1, URI of \"cognitive psychologist\": NIL. Cognitive_psychologist redirects to Cognitive_psychology, which is the field, not the job.",
+    "Paragraph 1, URI of \"Chief Scientific Advisor\": NIL. Chief_Scientific_Advisor redirects to the UK government role.",
+    "Paragraph 1, URI of \"Vector Institute\": NIL. Vector_Institute is a disambiguation page, and Vector_Institute_(University_of_Toronto) has no label, type or abstract of its own.",
+    "Paragraph 3, URI of \"Cambridge\": University_of_Cambridge, not the city, because we typed it Organisation (King's College is part of the university).",
+    "Paragraph 3, URI of the two degrees: NIL. Bachelor_of_Arts and Doctor_of_Philosophy exist, but they are the degree in general, not this BA or this PhD."
+  ],
   "entities": [
     {
       "paragraph": 1,
-      "mention": "",
+      "mention": "Geoffrey Everest Hinton",
       "occurrence": 1,
-      "type": "",
-      "entity": "",
-      "uri": ""
+      "type": "Person",
+      "entity": "Geoffrey Everest Hinton",
+      "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"
+    },
+    {
+      "paragraph": 1,
+      "mention": "6 December 1947",
+      "occurrence": 1,
+      "type": "Date",
+      "entity": "6 December 1947",
+      "uri": "NIL"
+    },
+    {
+      "paragraph": 1,
+      "mention": "cognitive psychologist",
+      "occurrence": 1,
+      "type": "Other",
+      "entity": "cognitive psychologist",
+      "uri": "NIL"
+    },
+    {
+      "paragraph": 1,
+      "mention": "computer scientist",
+      "occurrence": 1,
+      "type": "Other",
+      "entity": "computer scientist",
+      "uri": "http://dbpedia.org/resource/Computer_scientist"
+    },
+    {
+      "paragraph": 1,
+      "mention": "his",
+      "occurrence": 1,
+      "type": "Person",
+      "entity": "Geoffrey Everest Hinton",
+      "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"
+    },
+    {
+      "paragraph": 1,
+      "mention": "artificial neural networks",
+      "occurrence": 1,
+      "type": "Other",
+      "entity": "artificial neural networks",
+      "uri": "http://dbpedia.org/resource/Neural_network_(machine_learning)"
+    },
+    {
+      "paragraph": 1,
+      "mention": "2013",
+      "occurrence": 1,
+      "type": "Date",
+      "entity": "2013",
+      "uri": "NIL"
+    },
+    {
+      "paragraph": 1,
+      "mention": "he",
+      "occurrence": 1,
+      "type": "Person",
+      "entity": "Geoffrey Everest Hinton",
+      "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"
+    },
+    {
+      "paragraph": 1,
+      "mention": "his",
+      "occurrence": 2,
+      "type": "Person",
+      "entity": "Geoffrey Everest Hinton",
+      "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"
+    },
+    {
+      "paragraph": 1,
+      "mention": "Google",
+      "occurrence": 1,
+      "type": "Organisation",
+      "entity": "Google",
+      "uri": "http://dbpedia.org/resource/Google"
+    },
+    {
+      "paragraph": 1,
+      "mention": "Google Brain",
+      "occurrence": 1,
+      "type": "Organisation",
+      "entity": "Google Brain",
+      "uri": "http://dbpedia.org/resource/Google_Brain"
+    },
+    {
+      "paragraph": 1,
+      "mention": "University of Toronto",
+      "occurrence": 1,
+      "type": "Organisation",
+      "entity": "University of Toronto",
+      "uri": "http://dbpedia.org/resource/University_of_Toronto"
+    },
+    {
+      "paragraph": 1,
+      "mention": "2017",
+      "occurrence": 1,
+      "type": "Date",
+      "entity": "2017",
+      "uri": "NIL"
+    },
+    {
+      "paragraph": 1,
+      "mention": "he",
+      "occurrence": 2,
+      "type": "Person",
+      "entity": "Geoffrey Everest Hinton",
+      "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"
+    },
+    {
+      "paragraph": 1,
+      "mention": "Chief Scientific Advisor",
+      "occurrence": 1,
+      "type": "Other",
+      "entity": "Chief Scientific Advisor",
+      "uri": "NIL"
+    },
+    {
+      "paragraph": 1,
+      "mention": "Vector Institute",
+      "occurrence": 1,
+      "type": "Organisation",
+      "entity": "Vector Institute",
+      "uri": "NIL"
+    },
+    {
+      "paragraph": 1,
+      "mention": "Toronto",
+      "occurrence": 2,
+      "type": "Place",
+      "entity": "Toronto",
+      "uri": "http://dbpedia.org/resource/Toronto"
     },
     {
       "paragraph": 3,
-      "mention": "",
+      "mention": "Hinton",
       "occurrence": 1,
-      "type": "",
-      "entity": "",
-      "uri": ""
+      "type": "Person",
+      "entity": "Geoffrey Everest Hinton",
+      "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"
+    },
+    {
+      "paragraph": 3,
+      "mention": "King's College",
+      "occurrence": 1,
+      "type": "Organisation",
+      "entity": "King's College",
+      "uri": "http://dbpedia.org/resource/King's_College,_Cambridge"
+    },
+    {
+      "paragraph": 3,
+      "mention": "Cambridge",
+      "occurrence": 1,
+      "type": "Organisation",
+      "entity": "Cambridge",
+      "uri": "http://dbpedia.org/resource/University_of_Cambridge"
+    },
+    {
+      "paragraph": 3,
+      "mention": "1970",
+      "occurrence": 1,
+      "type": "Date",
+      "entity": "1970",
+      "uri": "NIL"
+    },
+    {
+      "paragraph": 3,
+      "mention": "Bachelor of Arts in experimental psychology",
+      "occurrence": 1,
+      "type": "Other",
+      "entity": "Bachelor of Arts in experimental psychology",
+      "uri": "NIL"
+    },
+    {
+      "paragraph": 3,
+      "mention": "He",
+      "occurrence": 1,
+      "type": "Person",
+      "entity": "Geoffrey Everest Hinton",
+      "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"
+    },
+    {
+      "paragraph": 3,
+      "mention": "his",
+      "occurrence": 1,
+      "type": "Person",
+      "entity": "Geoffrey Everest Hinton",
+      "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"
+    },
+    {
+      "paragraph": 3,
+      "mention": "University of Edinburgh",
+      "occurrence": 1,
+      "type": "Organisation",
+      "entity": "University of Edinburgh",
+      "uri": "http://dbpedia.org/resource/University_of_Edinburgh"
+    },
+    {
+      "paragraph": 3,
+      "mention": "he",
+      "occurrence": 1,
+      "type": "Person",
+      "entity": "Geoffrey Everest Hinton",
+      "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"
+    },
+    {
+      "paragraph": 3,
+      "mention": "PhD in artificial intelligence",
+      "occurrence": 1,
+      "type": "Other",
+      "entity": "PhD in artificial intelligence",
+      "uri": "NIL"
+    },
+    {
+      "paragraph": 3,
+      "mention": "1978",
+      "occurrence": 1,
+      "type": "Date",
+      "entity": "1978",
+      "uri": "NIL"
+    },
+    {
+      "paragraph": 3,
+      "mention": "Christopher Longuet-Higgins",
+      "occurrence": 1,
+      "type": "Person",
+      "entity": "Christopher Longuet-Higgins",
+      "uri": "http://dbpedia.org/resource/Christopher_Longuet-Higgins"
     }
   ],
   "triplets": [
     {
       "paragraph": 1,
-      "subject": "",
-      "relation": "",
-      "object": ""
+      "subject": "Geoffrey Everest Hinton",
+      "relation": "bornOn",
+      "object": "6 December 1947"
+    },
+    {
+      "paragraph": 1,
+      "subject": "Geoffrey Everest Hinton",
+      "relation": "hasRole",
+      "object": "cognitive psychologist"
+    },
+    {
+      "paragraph": 1,
+      "subject": "Geoffrey Everest Hinton",
+      "relation": "hasRole",
+      "object": "computer scientist"
+    },
+    {
+      "paragraph": 1,
+      "subject": "Geoffrey Everest Hinton",
+      "relation": "fieldOfWork",
+      "object": "artificial neural networks"
+    },
+    {
+      "paragraph": 1,
+      "subject": "Geoffrey Everest Hinton",
+      "relation": "cofounded",
+      "object": "Vector Institute"
+    },
+    {
+      "paragraph": 1,
+      "subject": "Vector Institute",
+      "relation": "locatedIn",
+      "object": "Toronto"
+    },
+    {
+      "paragraph": 1,
+      "subject": "Geoffrey Everest Hinton",
+      "relation": "worksAt",
+      "object": "Google Brain"
+    },
+    {
+      "paragraph": 1,
+      "subject": "Google Brain",
+      "relation": "partOf",
+      "object": "Google"
+    },
+    {
+      "paragraph": 1,
+      "subject": "Geoffrey Everest Hinton",
+      "relation": "worksAt",
+      "object": "University of Toronto"
+    },
+    {
+      "paragraph": 1,
+      "subject": "Geoffrey Everest Hinton",
+      "relation": "hasRole",
+      "object": "Chief Scientific Advisor"
+    },
+    {
+      "paragraph": 1,
+      "subject": "Geoffrey Everest Hinton",
+      "relation": "worksAt",
+      "object": "Vector Institute"
     },
     {
       "paragraph": 3,
-      "subject": "",
-      "relation": "",
-      "object": ""
+      "subject": "Geoffrey Everest Hinton",
+      "relation": "educatedAt",
+      "object": "King's College"
+    },
+    {
+      "paragraph": 3,
+      "subject": "King's College",
+      "relation": "partOf",
+      "object": "Cambridge"
+    },
+    {
+      "paragraph": 3,
+      "subject": "Geoffrey Everest Hinton",
+      "relation": "awardReceived",
+      "object": "Bachelor of Arts in experimental psychology"
+    },
+    {
+      "paragraph": 3,
+      "subject": "Geoffrey Everest Hinton",
+      "relation": "educatedAt",
+      "object": "University of Edinburgh"
+    },
+    {
+      "paragraph": 3,
+      "subject": "Geoffrey Everest Hinton",
+      "relation": "awardReceived",
+      "object": "PhD in artificial intelligence"
+    },
+    {
+      "paragraph": 3,
+      "subject": "Geoffrey Everest Hinton",
+      "relation": "doctoralAdvisor",
+      "object": "Christopher Longuet-Higgins"
     }
   ]
 }
