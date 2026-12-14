@@ -126,11 +126,11 @@ Some cases stay contradictory, and we didn't settle them:
 \begin{itemize}
 \item \textbf{H1 refuted, H2 refuted.} It's the opposite: KeyBERT wins ROUGE-1 and TF-IDF wins BERTScore. KeyBERT's two-word phrases often contain the tag, so ROUGE-1 counts the word. TF-IDF's picks are closer to the tags as written, which helps it on BERTScore.
 \item \textbf{H3 refuted.} TextRank is last on both. Its phrases are too long, about 5 words, so they bring many words that aren't in the tags.
-\item \textbf{H4 confirmed, H5 and H6 refuted.} From the shortest to the longest third of the papers, ROUGE-1 goes from 0.157 to 0.198 for TF-IDF, 0.127 to 0.148 for TextRank and 0.199 to 0.238 for KeyBERT. All three do better on long papers, so frequency may not be the reason for H4.
+\item \textbf{H4 confirmed, H5 and H6 refuted.} From the shortest to the longest third of the papers, ROUGE-1 goes from 0.157 to 0.198 for TF-IDF, 0.127 to 0.148 for TextRank and 0.199 to 0.238 for KeyBERT. All three do better on long papers, so frequency may not be the reason for H4. For H5, we expected generic words to take over in long papers, but maybe the main terms are repeated more too, so they stay central. For H6, KeyBERT only reads the first 256 tokens whatever the length, so a longer paper doesn't hurt it. The title and abstract seem to be enough to get the topic.
 \item \textbf{H7 depends on the machine.} KeyBERT was the slowest on Loïc's CPU (2.5x), but TF-IDF was slightly slower on the GPU laptop (1.350 s per paper against 1.196 s).
 \item \textbf{H8 refuted.} The best is 0.129, far below 0.3. Generic keyphrases and preprocessing noise explain a good part of it.
 \item \textbf{H9 confirmed}, but the test wasn't great: BERTScore is always between 0.80 and 0.86 here, so it had to be above.
-\item \textbf{H10 undecidable.} Our two counts don't point to the same method. TextRank has the most keyphrases coming from the headers and footers (0.18 per paper). KeyBERT changes the most when we remove them (8.59 keyphrases out of 10). TF-IDF is actually the least affected, because the IDF of these words is low.
+\item \textbf{H10 undecidable.} Our two counts don't point to the same method. TextRank has the most keyphrases coming from the headers and footers (0.18 per paper). KeyBERT changes the most when we remove them (8.59 keyphrases out of 10): the header probably fills most of the 256 tokens it reads, so removing it changes almost everything. TF-IDF is actually the least affected, because the IDF of these words is low.
 \item \textbf{H11 refuted.} BERTScore linked 0 of the 5 frequent acronyms and 0 of the 6 others. A list of tags gives it no context.
 \end{itemize}
 
@@ -174,12 +174,12 @@ Paper & Annotator A & Annotator B \\
 Tool & Part & What for, and why & How we checked \\
 \midrule
 Claude Code (Claude Opus 5.5) & Notebook, part 5 & Finding inconsistencies and small text fixes, faster than rereading everything & Changes compared with the notebook outputs \\
-Claude Code (Claude Opus 5.5) & H1 to H7 verdicts, reflection questions & Suggesting wordings from our results & We chose between the versions and changed some \\
+Claude Code (Claude Opus 5.5) & H1 to H7 and H10 verdicts, reflection questions & Suggesting wordings from our results & We chose between the versions and changed some \\
 Claude Code (Claude Opus 5.5) & Report & Writing it in \LaTeX{} from our notebook and our answers & Numbers compared with the notebook outputs \\
 \bottomrule
 \end{tabularx}
 \end{small}
 
-\textbf{Main prompt:} ``if you have questions ask me between versions of sentences which i prefer, to answer the questions, then use latex to write the report, keep it simple''. We kept most of the versions we picked, and changed the answers to reflection questions 3 and 4.
+\textbf{Main prompt:} ``review my work, find and explain mistakes''. We kept the small fixes, and left two contradictions as open cases in the report.
 
 \end{document}
