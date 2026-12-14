@@ -1,35 +1,55 @@
 {
   "annotator": "A",
   "entities": [
-    {
-      "paragraph": 1,
-      "mention": "",
-      "occurrence": 1,
-      "type": "",
-      "entity": "",
-      "uri": ""
-    },
-    {
-      "paragraph": 3,
-      "mention": "",
-      "occurrence": 1,
-      "type": "",
-      "entity": "",
-      "uri": ""
-    }
+    {"paragraph": 1, "mention": "Geoffrey Everest Hinton", "occurrence": 1, "type": "Person", "entity": "Geoffrey Hinton", "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"},
+    {"paragraph": 1, "mention": "6 December 1947", "occurrence": 1, "type": "Date", "entity": "6 December 1947", "uri": "NIL"},
+    {"paragraph": 1, "mention": "cognitive psychologist", "occurrence": 1, "type": "Other", "entity": "cognitive psychologist", "uri": "http://dbpedia.org/resource/Cognitive_psychology"},
+    {"paragraph": 1, "mention": "computer scientist", "occurrence": 1, "type": "Other", "entity": "computer scientist", "uri": "http://dbpedia.org/resource/Computer_scientist"},
+    {"paragraph": 1, "mention": "his", "occurrence": 1, "type": "Person", "entity": "Geoffrey Hinton", "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"},
+    {"paragraph": 1, "mention": "artificial neural networks", "occurrence": 1, "type": "Other", "entity": "artificial neural networks", "uri": "http://dbpedia.org/resource/Neural_network_(machine_learning)"},
+    {"paragraph": 1, "mention": "2013", "occurrence": 1, "type": "Date", "entity": "2013", "uri": "http://dbpedia.org/resource/2013"},
+    {"paragraph": 1, "mention": "he", "occurrence": 1, "type": "Person", "entity": "Geoffrey Hinton", "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"},
+    {"paragraph": 1, "mention": "his", "occurrence": 2, "type": "Person", "entity": "Geoffrey Hinton", "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"},
+    {"paragraph": 1, "mention": "Google", "occurrence": 1, "type": "Organisation", "entity": "Google", "uri": "http://dbpedia.org/resource/Google"},
+    {"paragraph": 1, "mention": "Google Brain", "occurrence": 1, "type": "Organisation", "entity": "Google Brain", "uri": "http://dbpedia.org/resource/Google_Brain"},
+    {"paragraph": 1, "mention": "University of Toronto", "occurrence": 1, "type": "Organisation", "entity": "University of Toronto", "uri": "http://dbpedia.org/resource/University_of_Toronto"},
+    {"paragraph": 1, "mention": "2017", "occurrence": 1, "type": "Date", "entity": "2017", "uri": "http://dbpedia.org/resource/2017"},
+    {"paragraph": 1, "mention": "he", "occurrence": 2, "type": "Person", "entity": "Geoffrey Hinton", "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"},
+    {"paragraph": 1, "mention": "Chief Scientific Advisor", "occurrence": 1, "type": "Other", "entity": "Chief Scientific Advisor", "uri": "NIL"},
+    {"paragraph": 1, "mention": "Vector Institute", "occurrence": 1, "type": "Organisation", "entity": "Vector Institute", "uri": "http://dbpedia.org/resource/Vector_Institute_(Canada)"},
+    {"paragraph": 1, "mention": "Toronto", "occurrence": 2, "type": "Place", "entity": "Toronto", "uri": "http://dbpedia.org/resource/Toronto"},
+    {"paragraph": 3, "mention": "Hinton", "occurrence": 1, "type": "Person", "entity": "Geoffrey Hinton", "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"},
+    {"paragraph": 3, "mention": "King's College", "occurrence": 1, "type": "Organisation", "entity": "King's College", "uri": "http://dbpedia.org/resource/King's_College,_Cambridge"},
+    {"paragraph": 3, "mention": "Cambridge", "occurrence": 1, "type": "Place", "entity": "Cambridge", "uri": "http://dbpedia.org/resource/Cambridge"},
+    {"paragraph": 3, "mention": "1970", "occurrence": 1, "type": "Date", "entity": "1970", "uri": "http://dbpedia.org/resource/1970"},
+    {"paragraph": 3, "mention": "Bachelor of Arts in experimental psychology", "occurrence": 1, "type": "Other", "entity": "Bachelor of Arts in experimental psychology", "uri": "NIL"},
+    {"paragraph": 3, "mention": "He", "occurrence": 1, "type": "Person", "entity": "Geoffrey Hinton", "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"},
+    {"paragraph": 3, "mention": "his", "occurrence": 1, "type": "Person", "entity": "Geoffrey Hinton", "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"},
+    {"paragraph": 3, "mention": "University of Edinburgh", "occurrence": 1, "type": "Organisation", "entity": "University of Edinburgh", "uri": "http://dbpedia.org/resource/University_of_Edinburgh"},
+    {"paragraph": 3, "mention": "Edinburgh", "occurrence": 1, "type": "Place", "entity": "Edinburgh", "uri": "http://dbpedia.org/resource/Edinburgh"},
+    {"paragraph": 3, "mention": "he", "occurrence": 1, "type": "Person", "entity": "Geoffrey Hinton", "uri": "http://dbpedia.org/resource/Geoffrey_Hinton"},
+    {"paragraph": 3, "mention": "PhD in artificial intelligence", "occurrence": 1, "type": "Other", "entity": "PhD in artificial intelligence", "uri": "NIL"},
+    {"paragraph": 3, "mention": "1978", "occurrence": 1, "type": "Date", "entity": "1978", "uri": "http://dbpedia.org/resource/1978"},
+    {"paragraph": 3, "mention": "Christopher Longuet-Higgins", "occurrence": 1, "type": "Person", "entity": "Christopher Longuet-Higgins", "uri": "http://dbpedia.org/resource/Christopher_Longuet-Higgins"}
   ],
   "triplets": [
-    {
-      "paragraph": 1,
-      "subject": "",
-      "relation": "",
-      "object": ""
-    },
-    {
-      "paragraph": 3,
-      "subject": "",
-      "relation": "",
-      "object": ""
-    }
+    {"paragraph": 1, "subject": "Geoffrey Hinton", "relation": "bornOn", "object": "6 December 1947"},
+    {"paragraph": 1, "subject": "Geoffrey Hinton", "relation": "hasRole", "object": "cognitive psychologist"},
+    {"paragraph": 1, "subject": "Geoffrey Hinton", "relation": "hasRole", "object": "computer scientist"},
+    {"paragraph": 1, "subject": "Geoffrey Hinton", "relation": "fieldOfWork", "object": "artificial neural networks"},
+    {"paragraph": 1, "subject": "Geoffrey Hinton", "relation": "worksAt", "object": "Google"},
+    {"paragraph": 1, "subject": "Google Brain", "relation": "partOf", "object": "Google"},
+    {"paragraph": 1, "subject": "Geoffrey Hinton", "relation": "worksAt", "object": "University of Toronto"},
+    {"paragraph": 1, "subject": "Geoffrey Hinton", "relation": "cofounded", "object": "Vector Institute"},
+    {"paragraph": 1, "subject": "Geoffrey Hinton", "relation": "hasRole", "object": "Chief Scientific Advisor"},
+    {"paragraph": 1, "subject": "Geoffrey Hinton", "relation": "worksAt", "object": "Vector Institute"},
+    {"paragraph": 1, "subject": "Vector Institute", "relation": "locatedIn", "object": "Toronto"},
+    {"paragraph": 3, "subject": "Geoffrey Hinton", "relation": "educatedAt", "object": "King's College"},
+    {"paragraph": 3, "subject": "King's College", "relation": "locatedIn", "object": "Cambridge"},
+    {"paragraph": 3, "subject": "Geoffrey Hinton", "relation": "awardReceived", "object": "Bachelor of Arts in experimental psychology"},
+    {"paragraph": 3, "subject": "Geoffrey Hinton", "relation": "educatedAt", "object": "University of Edinburgh"},
+    {"paragraph": 3, "subject": "University of Edinburgh", "relation": "locatedIn", "object": "Edinburgh"},
+    {"paragraph": 3, "subject": "Geoffrey Hinton", "relation": "awardReceived", "object": "PhD in artificial intelligence"},
+    {"paragraph": 3, "subject": "Geoffrey Hinton", "relation": "doctoralAdvisor", "object": "Christopher Longuet-Higgins"}
   ]
 }
