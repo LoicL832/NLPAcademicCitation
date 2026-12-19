@@ -197,6 +197,19 @@ def test_aliases_labelled_and_unlabelled():
     assert len(result["wrong"]) == 1
 
 
+def test_uri_aliases():
+    rows = [row("M. Curie", "place of birth", "Warsaw")]
+    relation_map = {"place of birth": "bornIn"}
+    assert score(rows, relation_map)["labelled"]["correct"] == 0
+    linked = score_triplets(rows, GOLD, PARAGRAPHS, [1], relation_map,
+                            uris={"M. Curie": DBR + "Marie_Curie", "Warsaw": DBR + "Warsaw"})
+    assert linked["labelled"]["correct"] == 1
+    # NIL and a URI of no gold entity change nothing
+    other = score_triplets(rows, GOLD, PARAGRAPHS, [1], relation_map,
+                           uris={"M. Curie": DBR + "Pierre_Curie", "Warsaw": NIL})
+    assert other["labelled"]["correct"] == 0
+
+
 def test_inverse_mapping_and_reversed_triplet():
     rows = [row("Nobel Prize", "winner", "Marie Curie")]
     assert score(rows, {"winner": "^won"})["labelled"]["correct"] == 1

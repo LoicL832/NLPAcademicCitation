@@ -8204,5 +8204,1960 @@
   "@types": "",
   "@sparql": "",
   "@policy": "whitelist"
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"With David E. Rumelhart and Ronald J. Williams, Hinton was co-author of a highly cited paper published in 1986 that popularized the backpropagation algorithm for training multi-layer neural networks, although they were not the first to propose the approach. Hinton is viewed by some as a leading figure in the deep learning community and is referred to by some as the \\\"Godfather of Deep Learning\\\". The dramatic image-recognition milestone of the AlexNet designed by his student Alex Krizhevsky for the ImageNet challenge 2012 helped to revolutionize the field of computer vision. Hinton was awarded the 2018 Turing Prize alongside Yoshua Bengio and Yann LeCun for their work on deep learning.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "With David E. Rumelhart and Ronald J. Williams, Hinton was co-author of a highly cited paper published in 1986 that popularized the backpropagation algorithm for training multi-layer neural networks, although they were not the first to propose the approach. Hinton is viewed by some as a leading figure in the deep learning community and is referred to by some as the \"Godfather of Deep Learning\". The dramatic image-recognition milestone of the AlexNet designed by his student Alex Krizhevsky for the ImageNet challenge 2012 helped to revolutionize the field of computer vision. Hinton was awarded the 2018 Turing Prize alongside Yoshua Bengio and Yann LeCun for their work on deep learning.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Williams_College",
+    "@support": "2731",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "Williams",
+    "@offset": "38",
+    "@similarityScore": "0.5770600021664761",
+    "@percentageOfSecondRank": "0.7218087632355693"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "48",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "7.313682760558755E-55"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Backpropagation",
+    "@support": "218",
+    "@types": "",
+    "@surfaceForm": "backpropagation",
+    "@offset": "132",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Artificial_intelligence",
+    "@support": "11996",
+    "@types": "",
+    "@surfaceForm": "algorithm",
+    "@offset": "148",
+    "@similarityScore": "0.9992168381121755",
+    "@percentageOfSecondRank": "7.837757111303941E-4"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Artificial_neural_network",
+    "@support": "985",
+    "@types": "",
+    "@surfaceForm": "neural networks",
+    "@offset": "183",
+    "@similarityScore": "0.9770819637753135",
+    "@percentageOfSecondRank": "0.023455592339646923"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "258",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "7.313682760558755E-55"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Deep_learning",
+    "@support": "1040",
+    "@types": "",
+    "@surfaceForm": "deep learning",
+    "@offset": "310",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/The_Godfather",
+    "@support": "2263",
+    "@types": "Wikidata:Q386724,Wikidata:Q11424,Schema:Movie,Schema:CreativeWork,DBpedia:Work,DBpedia:Film",
+    "@surfaceForm": "Godfather",
+    "@offset": "369",
+    "@similarityScore": "0.999332454455743",
+    "@percentageOfSecondRank": "6.646366746897186E-4"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Deep_learning",
+    "@support": "1040",
+    "@types": "",
+    "@surfaceForm": "Deep Learning",
+    "@offset": "382",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Computer_vision",
+    "@support": "1726",
+    "@types": "",
+    "@surfaceForm": "image-recognition",
+    "@offset": "411",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Computer_vision",
+    "@support": "1726",
+    "@types": "",
+    "@surfaceForm": "computer vision",
+    "@offset": "563",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "1.437840526154394E-25"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "580",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "7.313682760558755E-55"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Turing_Award",
+    "@support": "678",
+    "@types": "Wikidata:Q618779,DBpedia:Award",
+    "@surfaceForm": "Turing Prize",
+    "@offset": "608",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Deep_learning",
+    "@support": "1040",
+    "@types": "",
+    "@surfaceForm": "deep learning",
+    "@offset": "678",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"After his PhD he worked at the University of Sussex, and (after difficulty finding funding in Britain) the University of California, San Diego, and Carnegie Mellon University. He was the founding director of the Gatsby Charitable Foundation Computational Neuroscience Unit at University College London, and is currently a professor in the computer science department at the University of Toronto. He holds a Canada Research Chair in Machine Learning, and is currently an advisor for the Learning in Machines & Brains program at the Canadian Institute for Advanced Research. Hinton taught a free online course on Neural Networks on the education platform Coursera in 2012. Hinton joined Google in March 2013 when his company, DNNresearch Inc., was acquired. He is planning to \\\"divide his time between his university research and his work at Google\\\".\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "After his PhD he worked at the University of Sussex, and (after difficulty finding funding in Britain) the University of California, San Diego, and Carnegie Mellon University. He was the founding director of the Gatsby Charitable Foundation Computational Neuroscience Unit at University College London, and is currently a professor in the computer science department at the University of Toronto. He holds a Canada Research Chair in Machine Learning, and is currently an advisor for the Learning in Machines & Brains program at the Canadian Institute for Advanced Research. Hinton taught a free online course on Neural Networks on the education platform Coursera in 2012. Hinton joined Google in March 2013 when his company, DNNresearch Inc., was acquired. He is planning to \"divide his time between his university research and his work at Google\".",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Doctor_of_Philosophy",
+    "@support": "31152",
+    "@types": "",
+    "@surfaceForm": "PhD",
+    "@offset": "10",
+    "@similarityScore": "0.9999879709883305",
+    "@percentageOfSecondRank": "9.840714273686839E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Sussex",
+    "@support": "12070",
+    "@types": "Wikidata:Q3455524,Schema:Place,Schema:AdministrativeArea,DBpedia:Region,DBpedia:PopulatedPlace,DBpedia:Place,DBpedia:Location,DBpedia:AdministrativeRegion",
+    "@surfaceForm": "Sussex",
+    "@offset": "45",
+    "@similarityScore": "0.9997531782686727",
+    "@percentageOfSecondRank": "2.3555238894133363E-4"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/United_Kingdom",
+    "@support": "174100",
+    "@types": "Wikidata:Q6256,Schema:Place,Schema:Country,DBpedia:PopulatedPlace,DBpedia:Place,DBpedia:Location,DBpedia:Country",
+    "@surfaceForm": "Britain",
+    "@offset": "94",
+    "@similarityScore": "0.9938280373832351",
+    "@percentageOfSecondRank": "0.00539398915316632"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/California",
+    "@support": "200151",
+    "@types": "Wikidata:Q3455524,Schema:Place,Schema:AdministrativeArea,DBpedia:Region,DBpedia:PopulatedPlace,DBpedia:Place,DBpedia:Location,DBpedia:AdministrativeRegion",
+    "@surfaceForm": "California",
+    "@offset": "121",
+    "@similarityScore": "0.9999996603406212",
+    "@percentageOfSecondRank": "1.384937766334931E-7"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/San_Diego",
+    "@support": "38299",
+    "@types": "Wikidata:Q515,Wikidata:Q486972,Schema:Place,Schema:City,DBpedia:Settlement,DBpedia:PopulatedPlace,DBpedia:Place,DBpedia:Location,DBpedia:City",
+    "@surfaceForm": "San Diego",
+    "@offset": "133",
+    "@similarityScore": "0.8905020816720985",
+    "@percentageOfSecondRank": "0.12296115749225299"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Carnegie_Mellon_University",
+    "@support": "5374",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "Carnegie Mellon University",
+    "@offset": "148",
+    "@similarityScore": "0.9999999999995453",
+    "@percentageOfSecondRank": "4.0052128124785685E-13"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Computational_neuroscience",
+    "@support": "289",
+    "@types": "",
+    "@surfaceForm": "Computational Neuroscience",
+    "@offset": "241",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/University_College_London",
+    "@support": "8398",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "University College London",
+    "@offset": "276",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "9.1377704335585E-15"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Professor",
+    "@support": "21016",
+    "@types": "",
+    "@surfaceForm": "professor",
+    "@offset": "322",
+    "@similarityScore": "0.9999296346292118",
+    "@percentageOfSecondRank": "6.877612683849566E-5"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Computer_science",
+    "@support": "11922",
+    "@types": "",
+    "@surfaceForm": "computer science",
+    "@offset": "339",
+    "@similarityScore": "0.9999999977643483",
+    "@percentageOfSecondRank": "2.234531111915837E-9"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Toronto",
+    "@support": "95094",
+    "@types": "Wikidata:Q515,Wikidata:Q486972,Schema:Place,Schema:City,DBpedia:Settlement,DBpedia:PopulatedPlace,DBpedia:Place,DBpedia:Location,DBpedia:City",
+    "@surfaceForm": "Toronto",
+    "@offset": "388",
+    "@similarityScore": "0.9999997458905096",
+    "@percentageOfSecondRank": "1.9135998676451083E-7"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Canada_Research_Chair",
+    "@support": "730",
+    "@types": "",
+    "@surfaceForm": "Canada Research Chair",
+    "@offset": "408",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Machine_learning",
+    "@support": "4600",
+    "@types": "",
+    "@surfaceForm": "Machine Learning",
+    "@offset": "433",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "3.8988255553546575E-24"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Intelligence",
+    "@support": "5265",
+    "@types": "",
+    "@surfaceForm": "Brains",
+    "@offset": "510",
+    "@similarityScore": "0.9456197501028301",
+    "@percentageOfSecondRank": "0.057507518771580536"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Canadians",
+    "@support": "58301",
+    "@types": "Wikidata:Q41710,DBpedia:EthnicGroup",
+    "@surfaceForm": "Canadian",
+    "@offset": "532",
+    "@similarityScore": "0.6236329724613677",
+    "@percentageOfSecondRank": "0.6028570369520424"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "574",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "6.05886293095721E-28"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "Neural Networks",
+    "@offset": "612",
+    "@similarityScore": "0.5994221546061638",
+    "@percentageOfSecondRank": "0.6682733401087853"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Education",
+    "@support": "25474",
+    "@types": "",
+    "@surfaceForm": "education",
+    "@offset": "635",
+    "@similarityScore": "0.9999919715579019",
+    "@percentageOfSecondRank": "6.629127512584744E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Coursera",
+    "@support": "293",
+    "@types": "Wikidata:Q386724,Schema:WebSite,Schema:CreativeWork,DBpedia:Work,DBpedia:Website",
+    "@surfaceForm": "Coursera",
+    "@offset": "654",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "672",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "6.05886293095721E-28"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Google",
+    "@support": "36232",
+    "@types": "Wikidata:Q4830453,Wikidata:Q43229,Wikidata:Q24229398,DUL:SocialPerson,DUL:Agent,Schema:Organization,DBpedia:Organisation,DBpedia:Agent,DBpedia:Company",
+    "@surfaceForm": "Google",
+    "@offset": "686",
+    "@similarityScore": "0.999999861231127",
+    "@percentageOfSecondRank": "1.3860850204343375E-7"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Google",
+    "@support": "36232",
+    "@types": "Wikidata:Q4830453,Wikidata:Q43229,Wikidata:Q24229398,DUL:SocialPerson,DUL:Agent,Schema:Organization,DBpedia:Organisation,DBpedia:Agent,DBpedia:Company",
+    "@surfaceForm": "Google",
+    "@offset": "840",
+    "@similarityScore": "0.999999861231127",
+    "@percentageOfSecondRank": "1.3860850204343375E-7"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"Hinton's research investigates ways of using neural networks for machine learning, memory, perception and symbol processing. He has authored or co-authored over 200 peer reviewed publications.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "Hinton's research investigates ways of using neural networks for machine learning, memory, perception and symbol processing. He has authored or co-authored over 200 peer reviewed publications.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "0",
+    "@similarityScore": "0.9999999794046064",
+    "@percentageOfSecondRank": "1.8433067166211517E-8"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural networks",
+    "@offset": "45",
+    "@similarityScore": "0.9852630064402604",
+    "@percentageOfSecondRank": "0.014945070236999043"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Machine_learning",
+    "@support": "4600",
+    "@types": "",
+    "@surfaceForm": "machine learning",
+    "@offset": "65",
+    "@similarityScore": "0.9999987011361406",
+    "@percentageOfSecondRank": "1.2894762271746706E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Memory",
+    "@support": "10685",
+    "@types": "",
+    "@surfaceForm": "memory",
+    "@offset": "83",
+    "@similarityScore": "0.999917271844613",
+    "@percentageOfSecondRank": "4.127283494432111E-5"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Peer_review",
+    "@support": "10298",
+    "@types": "",
+    "@surfaceForm": "peer reviewed",
+    "@offset": "165",
+    "@similarityScore": "0.9578607583747906",
+    "@percentageOfSecondRank": "0.04375230612210793"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"While Hinton was a professor at Carnegie Mellon University (1982–1987), David E. Rumelhart and Hinton and Ronald J. Williams applied the backpropagation algorithm to multi-layer neural networks. Their experiments showed that such networks can learn useful internal representations of data. In an interview of 2018, Hinton said that \\\"David E. Rumelhart came up with the basic idea of backpropagation, so it's his invention.\\\" Although this work was important in popularizing backpropagation, it was not the first to suggest the approach. Reverse-mode automatic differentiation, of which backpropagation is a special case, was proposed by Seppo Linnainmaa in 1970, and Paul Werbos proposed to use it to train neural networks in 1974.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "While Hinton was a professor at Carnegie Mellon University (1982–1987), David E. Rumelhart and Hinton and Ronald J. Williams applied the backpropagation algorithm to multi-layer neural networks. Their experiments showed that such networks can learn useful internal representations of data. In an interview of 2018, Hinton said that \"David E. Rumelhart came up with the basic idea of backpropagation, so it's his invention.\" Although this work was important in popularizing backpropagation, it was not the first to suggest the approach. Reverse-mode automatic differentiation, of which backpropagation is a special case, was proposed by Seppo Linnainmaa in 1970, and Paul Werbos proposed to use it to train neural networks in 1974.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "6",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "1.058671776226946E-34"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Professor",
+    "@support": "21016",
+    "@types": "",
+    "@surfaceForm": "professor",
+    "@offset": "19",
+    "@similarityScore": "0.9999979478148501",
+    "@percentageOfSecondRank": "1.8312026110617696E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Carnegie_Mellon_University",
+    "@support": "5374",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "Carnegie Mellon University",
+    "@offset": "32",
+    "@similarityScore": "0.9999999999994316",
+    "@percentageOfSecondRank": "6.081109205449498E-13"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "95",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "1.058671776226946E-34"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Williams_College",
+    "@support": "2731",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "Williams",
+    "@offset": "116",
+    "@similarityScore": "0.9886352721542997",
+    "@percentageOfSecondRank": "0.010535991082367488"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Backpropagation",
+    "@support": "218",
+    "@types": "",
+    "@surfaceForm": "backpropagation",
+    "@offset": "137",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Algorithm",
+    "@support": "14638",
+    "@types": "",
+    "@surfaceForm": "algorithm",
+    "@offset": "153",
+    "@similarityScore": "0.9999999999544116",
+    "@percentageOfSecondRank": "4.55997533637929E-11"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural networks",
+    "@offset": "178",
+    "@similarityScore": "0.9999983139576333",
+    "@percentageOfSecondRank": "1.6860452368276493E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Knowledge_representation_and_reasoning",
+    "@support": "532",
+    "@types": "",
+    "@surfaceForm": "internal representations",
+    "@offset": "256",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "9.26110543919941E-23"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "315",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "1.058671776226946E-34"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Backpropagation",
+    "@support": "218",
+    "@types": "",
+    "@surfaceForm": "backpropagation",
+    "@offset": "383",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Backpropagation",
+    "@support": "218",
+    "@types": "",
+    "@surfaceForm": "backpropagation",
+    "@offset": "473",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Backpropagation",
+    "@support": "218",
+    "@types": "",
+    "@surfaceForm": "backpropagation",
+    "@offset": "585",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Train",
+    "@support": "6497",
+    "@types": "",
+    "@surfaceForm": "train",
+    "@offset": "700",
+    "@similarityScore": "0.998509142150405",
+    "@percentageOfSecondRank": "0.0010869718223431623"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural networks",
+    "@offset": "706",
+    "@similarityScore": "0.9999983139576333",
+    "@percentageOfSecondRank": "1.6860452368276493E-6"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"During the same period, Hinton co-invented Boltzmann machines with David Ackley and Terry Sejnowski. His other contributions to neural network research include distributed representations, time delay neural network, mixtures of experts, Helmholtz machines and Product of Experts. In 2007 Hinton coauthored an unsupervised learning paper titled Unsupervised learning of image transformations. An accessible introduction to Geoffrey Hinton's research can be found in his articles in Scientific American in September 1992 and October 1993.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "During the same period, Hinton co-invented Boltzmann machines with David Ackley and Terry Sejnowski. His other contributions to neural network research include distributed representations, time delay neural network, mixtures of experts, Helmholtz machines and Product of Experts. In 2007 Hinton coauthored an unsupervised learning paper titled Unsupervised learning of image transformations. An accessible introduction to Geoffrey Hinton's research can be found in his articles in Scientific American in September 1992 and October 1993.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "24",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "1.0145526543140697E-27"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural network",
+    "@offset": "128",
+    "@similarityScore": "0.9399416856140176",
+    "@percentageOfSecondRank": "0.06389578769098903"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural network",
+    "@offset": "200",
+    "@similarityScore": "0.9399416856140176",
+    "@percentageOfSecondRank": "0.06389578769098903"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Hermann_von_Helmholtz",
+    "@support": "751",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Helmholtz",
+    "@offset": "237",
+    "@similarityScore": "0.9999974793985805",
+    "@percentageOfSecondRank": "2.429179140762242E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "288",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "1.0145526543140697E-27"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Unsupervised_learning",
+    "@support": "233",
+    "@types": "",
+    "@surfaceForm": "unsupervised learning",
+    "@offset": "309",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Unsupervised_learning",
+    "@support": "233",
+    "@types": "",
+    "@surfaceForm": "Unsupervised learning",
+    "@offset": "344",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Geoffrey Hinton",
+    "@offset": "422",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Scientific_American",
+    "@support": "3153",
+    "@types": "Wikidata:Q737498,Wikidata:Q386724,Wikidata:Q234460,Wikidata:Q1092563,Schema:CreativeWork,DBpedia:WrittenWork,DBpedia:Work,DBpedia:PeriodicalLiterature,DBpedia:AcademicJournal",
+    "@surfaceForm": "Scientific American",
+    "@offset": "481",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"In October and November 2017 respectively, Hinton published two open access research papers on the theme of capsule neural networks, which according to Hinton are \\\"finally something that works well\\\".\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "In October and November 2017 respectively, Hinton published two open access research papers on the theme of capsule neural networks, which according to Hinton are \"finally something that works well\".",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "43",
+    "@similarityScore": "0.9998137063814496",
+    "@percentageOfSecondRank": "1.448844756504565E-4"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Open_access",
+    "@support": "4032",
+    "@types": "",
+    "@surfaceForm": "open access",
+    "@offset": "64",
+    "@similarityScore": "0.9999904348989486",
+    "@percentageOfSecondRank": "4.703977351984904E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Space_capsule",
+    "@support": "342",
+    "@types": "",
+    "@surfaceForm": "capsule",
+    "@offset": "108",
+    "@similarityScore": "0.835516792159749",
+    "@percentageOfSecondRank": "0.056566944009343124"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural networks",
+    "@offset": "116",
+    "@similarityScore": "0.965913028326541",
+    "@percentageOfSecondRank": "0.03522790691575852"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "152",
+    "@similarityScore": "0.9998137063814496",
+    "@percentageOfSecondRank": "1.448844756504565E-4"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"Notable former PhD students and postdoctoral researchers from his group include Richard Zemel, Brendan Frey, Radford M. Neal, Ruslan Salakhutdinov, Ilya Sutskever, Yann LeCun and Zoubin Ghahramani.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "Notable former PhD students and postdoctoral researchers from his group include Richard Zemel, Brendan Frey, Radford M. Neal, Ruslan Salakhutdinov, Ilya Sutskever, Yann LeCun and Zoubin Ghahramani.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Doctor_of_Philosophy",
+    "@support": "31152",
+    "@types": "",
+    "@surfaceForm": "PhD",
+    "@offset": "15",
+    "@similarityScore": "0.9985881534617137",
+    "@percentageOfSecondRank": "9.91672482566512E-4"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Postdoctoral_researcher",
+    "@support": "2059",
+    "@types": "",
+    "@surfaceForm": "postdoctoral researchers",
+    "@offset": "32",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Radford_University",
+    "@support": "330",
+    "@types": "",
+    "@surfaceForm": "Radford",
+    "@offset": "109",
+    "@similarityScore": "0.9682331297446671",
+    "@percentageOfSecondRank": "0.02019631830415768"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"In 2017, he cofounded and became the Chief Scientific Advisor of the Vector Institute in Toronto. With David E. Rumelhart and Ronald J. Williams, Hinton was co-author of a highly cited paper published in 1986 that popularized the backpropagation algorithm for training multi-layer neural networks, although they were not the first to propose the approach. Hinton is viewed by some as a leading figure in the deep learning community and is referred to by some as the \\\"Godfather of Deep Learning\\\".\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "In 2017, he cofounded and became the Chief Scientific Advisor of the Vector Institute in Toronto. With David E. Rumelhart and Ronald J. Williams, Hinton was co-author of a highly cited paper published in 1986 that popularized the backpropagation algorithm for training multi-layer neural networks, although they were not the first to propose the approach. Hinton is viewed by some as a leading figure in the deep learning community and is referred to by some as the \"Godfather of Deep Learning\".",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Toronto",
+    "@support": "95094",
+    "@types": "Wikidata:Q515,Wikidata:Q486972,Schema:Place,Schema:City,DBpedia:Settlement,DBpedia:PopulatedPlace,DBpedia:Place,DBpedia:Location,DBpedia:City",
+    "@surfaceForm": "Toronto",
+    "@offset": "89",
+    "@similarityScore": "0.9999907807474884",
+    "@percentageOfSecondRank": "4.970483621576739E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Williams_College",
+    "@support": "2731",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "Williams",
+    "@offset": "136",
+    "@similarityScore": "0.7745197465234543",
+    "@percentageOfSecondRank": "0.2707532677197272"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "146",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "1.258592454192649E-26"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Backpropagation",
+    "@support": "218",
+    "@types": "",
+    "@surfaceForm": "backpropagation",
+    "@offset": "230",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Algorithm",
+    "@support": "14638",
+    "@types": "",
+    "@surfaceForm": "algorithm",
+    "@offset": "246",
+    "@similarityScore": "0.9999922744770507",
+    "@percentageOfSecondRank": "7.725581069151325E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural networks",
+    "@offset": "281",
+    "@similarityScore": "0.9684813888665147",
+    "@percentageOfSecondRank": "0.03254436429627299"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "356",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "1.258592454192649E-26"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Deep_learning",
+    "@support": "1040",
+    "@types": "",
+    "@surfaceForm": "deep learning",
+    "@offset": "408",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/The_Godfather",
+    "@support": "2263",
+    "@types": "Wikidata:Q386724,Wikidata:Q11424,Schema:Movie,Schema:CreativeWork,DBpedia:Work,DBpedia:Film",
+    "@surfaceForm": "Godfather",
+    "@offset": "467",
+    "@similarityScore": "0.99055107412199",
+    "@percentageOfSecondRank": "0.008857796252116511"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Deep_learning",
+    "@support": "1040",
+    "@types": "",
+    "@surfaceForm": "Deep Learning",
+    "@offset": "480",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"Hinton is viewed by some as a leading figure in the deep learning community and is referred to by some as the \\\"Godfather of Deep Learning\\\". The dramatic image-recognition milestone of the AlexNet designed by his student Alex Krizhevsky for the ImageNet challenge 2012 helped to revolutionize the field of computer vision. Hinton was awarded the 2018 Turing Prize alongside Yoshua Bengio and Yann LeCun for their work on deep learning.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "Hinton is viewed by some as a leading figure in the deep learning community and is referred to by some as the \"Godfather of Deep Learning\". The dramatic image-recognition milestone of the AlexNet designed by his student Alex Krizhevsky for the ImageNet challenge 2012 helped to revolutionize the field of computer vision. Hinton was awarded the 2018 Turing Prize alongside Yoshua Bengio and Yann LeCun for their work on deep learning.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "0",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "2.2597822248032636E-37"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Deep_learning",
+    "@support": "1040",
+    "@types": "",
+    "@surfaceForm": "deep learning",
+    "@offset": "52",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/The_Godfather",
+    "@support": "2263",
+    "@types": "Wikidata:Q386724,Wikidata:Q11424,Schema:Movie,Schema:CreativeWork,DBpedia:Work,DBpedia:Film",
+    "@surfaceForm": "Godfather",
+    "@offset": "111",
+    "@similarityScore": "0.9990791734471999",
+    "@percentageOfSecondRank": "9.115307822788086E-4"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Deep_learning",
+    "@support": "1040",
+    "@types": "",
+    "@surfaceForm": "Deep Learning",
+    "@offset": "124",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Computer_vision",
+    "@support": "1726",
+    "@types": "",
+    "@surfaceForm": "image-recognition",
+    "@offset": "153",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Computer_vision",
+    "@support": "1726",
+    "@types": "",
+    "@surfaceForm": "computer vision",
+    "@offset": "305",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "6.1237246809853484E-21"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "322",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "2.2597822248032636E-37"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Turing_Award",
+    "@support": "678",
+    "@types": "Wikidata:Q618779,DBpedia:Award",
+    "@surfaceForm": "Turing Prize",
+    "@offset": "350",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Deep_learning",
+    "@support": "1040",
+    "@types": "",
+    "@surfaceForm": "deep learning",
+    "@offset": "420",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"Hinton was awarded the 2018 Turing Prize alongside Yoshua Bengio and Yann LeCun for their work on deep learning. Hinton was educated at King's College, Cambridge graduating in 1970, with a Bachelor of Arts in experimental psychology. He continued his study at the University of Edinburgh where he was awarded a PhD in artificial intelligence in 1978 for research supervised by Christopher Longuet-Higgins.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "Hinton was awarded the 2018 Turing Prize alongside Yoshua Bengio and Yann LeCun for their work on deep learning. Hinton was educated at King's College, Cambridge graduating in 1970, with a Bachelor of Arts in experimental psychology. He continued his study at the University of Edinburgh where he was awarded a PhD in artificial intelligence in 1978 for research supervised by Christopher Longuet-Higgins.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "0",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "4.1200929852758337E-29"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Turing_Award",
+    "@support": "678",
+    "@types": "Wikidata:Q618779,DBpedia:Award",
+    "@surfaceForm": "Turing Prize",
+    "@offset": "28",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Deep_learning",
+    "@support": "1040",
+    "@types": "",
+    "@surfaceForm": "deep learning",
+    "@offset": "98",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "113",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "4.1200929852758337E-29"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/King",
+    "@support": "4279",
+    "@types": "",
+    "@surfaceForm": "King",
+    "@offset": "136",
+    "@similarityScore": "0.6800204516064194",
+    "@percentageOfSecondRank": "0.15818959944671457"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/University_of_Cambridge",
+    "@support": "30043",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "Cambridge",
+    "@offset": "152",
+    "@similarityScore": "0.9976276379446856",
+    "@percentageOfSecondRank": "0.002378000755668026"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Bachelor_of_Science",
+    "@support": "13742",
+    "@types": "",
+    "@surfaceForm": "Bachelor",
+    "@offset": "189",
+    "@similarityScore": "0.6483399147314031",
+    "@percentageOfSecondRank": "0.48305861772348935"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Experimental_psychology",
+    "@support": "763",
+    "@types": "",
+    "@surfaceForm": "experimental psychology",
+    "@offset": "209",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/University_of_Edinburgh",
+    "@support": "12627",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "Edinburgh",
+    "@offset": "278",
+    "@similarityScore": "0.9999828020828907",
+    "@percentageOfSecondRank": "1.7198111494953403E-5"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Doctor_of_Philosophy",
+    "@support": "31152",
+    "@types": "",
+    "@surfaceForm": "PhD",
+    "@offset": "311",
+    "@similarityScore": "0.9999999114080008",
+    "@percentageOfSecondRank": "4.918102771315081E-8"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Artificial_intelligence",
+    "@support": "11996",
+    "@types": "",
+    "@surfaceForm": "artificial intelligence",
+    "@offset": "318",
+    "@similarityScore": "0.9999999999935767",
+    "@percentageOfSecondRank": "6.436763862486022E-12"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"He continued his study at the University of Edinburgh where he was awarded a PhD in artificial intelligence in 1978 for research supervised by Christopher Longuet-Higgins. After his PhD he worked at the University of Sussex, and (after difficulty finding funding in Britain) the University of California, San Diego, and Carnegie Mellon University.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "He continued his study at the University of Edinburgh where he was awarded a PhD in artificial intelligence in 1978 for research supervised by Christopher Longuet-Higgins. After his PhD he worked at the University of Sussex, and (after difficulty finding funding in Britain) the University of California, San Diego, and Carnegie Mellon University.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/University_of_Edinburgh",
+    "@support": "12627",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "Edinburgh",
+    "@offset": "44",
+    "@similarityScore": "0.995842134068129",
+    "@percentageOfSecondRank": "0.004174760391499389"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Doctor_of_Philosophy",
+    "@support": "31152",
+    "@types": "",
+    "@surfaceForm": "PhD",
+    "@offset": "77",
+    "@similarityScore": "0.9999975136861039",
+    "@percentageOfSecondRank": "1.2757189310502702E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Artificial_intelligence",
+    "@support": "11996",
+    "@types": "",
+    "@surfaceForm": "artificial intelligence",
+    "@offset": "84",
+    "@similarityScore": "0.999999792782056",
+    "@percentageOfSecondRank": "1.9639345313242784E-7"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Doctor_of_Philosophy",
+    "@support": "31152",
+    "@types": "",
+    "@surfaceForm": "PhD",
+    "@offset": "182",
+    "@similarityScore": "0.9999975136861039",
+    "@percentageOfSecondRank": "1.2757189310502702E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Sussex",
+    "@support": "12070",
+    "@types": "Wikidata:Q3455524,Schema:Place,Schema:AdministrativeArea,DBpedia:Region,DBpedia:PopulatedPlace,DBpedia:Place,DBpedia:Location,DBpedia:AdministrativeRegion",
+    "@surfaceForm": "Sussex",
+    "@offset": "217",
+    "@similarityScore": "0.966673353827577",
+    "@percentageOfSecondRank": "0.03427438813152691"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/United_Kingdom",
+    "@support": "174100",
+    "@types": "Wikidata:Q6256,Schema:Place,Schema:Country,DBpedia:PopulatedPlace,DBpedia:Place,DBpedia:Location,DBpedia:Country",
+    "@surfaceForm": "Britain",
+    "@offset": "266",
+    "@similarityScore": "0.7732011276398015",
+    "@percentageOfSecondRank": "0.2670955913599407"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/California",
+    "@support": "200151",
+    "@types": "Wikidata:Q3455524,Schema:Place,Schema:AdministrativeArea,DBpedia:Region,DBpedia:PopulatedPlace,DBpedia:Place,DBpedia:Location,DBpedia:AdministrativeRegion",
+    "@surfaceForm": "California",
+    "@offset": "293",
+    "@similarityScore": "0.9999847019363743",
+    "@percentageOfSecondRank": "5.74422494277266E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/San_Diego",
+    "@support": "38299",
+    "@types": "Wikidata:Q515,Wikidata:Q486972,Schema:Place,Schema:City,DBpedia:Settlement,DBpedia:PopulatedPlace,DBpedia:Place,DBpedia:Location,DBpedia:City",
+    "@surfaceForm": "San Diego",
+    "@offset": "305",
+    "@similarityScore": "0.995885180996771",
+    "@percentageOfSecondRank": "0.004077011436882327"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Carnegie_Mellon_University",
+    "@support": "5374",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "Carnegie Mellon University",
+    "@offset": "320",
+    "@similarityScore": "0.9999999952787562",
+    "@percentageOfSecondRank": "4.576327613608197E-9"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"the University of California, San Diego, and Carnegie Mellon University. He was the founding director of the Gatsby Charitable Foundation Computational Neuroscience Unit at University College London, and is currently a professor in the computer science department at the University of Toronto. He holds a Canada Research Chair in Machine Learning, and is currently an advisor for the Learning in Machines & Brains program at the Canadian Institute for Advanced Research.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "the University of California, San Diego, and Carnegie Mellon University. He was the founding director of the Gatsby Charitable Foundation Computational Neuroscience Unit at University College London, and is currently a professor in the computer science department at the University of Toronto. He holds a Canada Research Chair in Machine Learning, and is currently an advisor for the Learning in Machines & Brains program at the Canadian Institute for Advanced Research.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/California",
+    "@support": "200151",
+    "@types": "Wikidata:Q3455524,Schema:Place,Schema:AdministrativeArea,DBpedia:Region,DBpedia:PopulatedPlace,DBpedia:Place,DBpedia:Location,DBpedia:AdministrativeRegion",
+    "@surfaceForm": "California",
+    "@offset": "18",
+    "@similarityScore": "0.9999958841950164",
+    "@percentageOfSecondRank": "2.195431188808514E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/San_Diego",
+    "@support": "38299",
+    "@types": "Wikidata:Q515,Wikidata:Q486972,Schema:Place,Schema:City,DBpedia:Settlement,DBpedia:PopulatedPlace,DBpedia:Place,DBpedia:Location,DBpedia:City",
+    "@surfaceForm": "San Diego",
+    "@offset": "30",
+    "@similarityScore": "0.9457706929447972",
+    "@percentageOfSecondRank": "0.05733013604178108"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Carnegie_Mellon_University",
+    "@support": "5374",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "Carnegie Mellon University",
+    "@offset": "45",
+    "@similarityScore": "0.9999999990691322",
+    "@percentageOfSecondRank": "9.308273041589246E-10"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Computational_neuroscience",
+    "@support": "289",
+    "@types": "",
+    "@surfaceForm": "Computational Neuroscience",
+    "@offset": "138",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/University_College_London",
+    "@support": "8398",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "University College London",
+    "@offset": "173",
+    "@similarityScore": "0.9999999998548219",
+    "@percentageOfSecondRank": "1.415414463691143E-10"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Professor",
+    "@support": "21016",
+    "@types": "",
+    "@surfaceForm": "professor",
+    "@offset": "219",
+    "@similarityScore": "0.9910058405667551",
+    "@percentageOfSecondRank": "0.009040103056101093"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Computer_science",
+    "@support": "11922",
+    "@types": "",
+    "@surfaceForm": "computer science",
+    "@offset": "236",
+    "@similarityScore": "0.9999986037509614",
+    "@percentageOfSecondRank": "1.394492884697974E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Toronto",
+    "@support": "95094",
+    "@types": "Wikidata:Q515,Wikidata:Q486972,Schema:Place,Schema:City,DBpedia:Settlement,DBpedia:PopulatedPlace,DBpedia:Place,DBpedia:Location,DBpedia:City",
+    "@surfaceForm": "Toronto",
+    "@offset": "285",
+    "@similarityScore": "0.9999977639537281",
+    "@percentageOfSecondRank": "9.132788205934457E-7"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Canada_Research_Chair",
+    "@support": "730",
+    "@types": "",
+    "@surfaceForm": "Canada Research Chair",
+    "@offset": "305",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Machine_learning",
+    "@support": "4600",
+    "@types": "",
+    "@surfaceForm": "Machine Learning",
+    "@offset": "330",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "6.558751897381155E-15"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Intelligence",
+    "@support": "5265",
+    "@types": "",
+    "@surfaceForm": "Brains",
+    "@offset": "407",
+    "@similarityScore": "0.8708210053656436",
+    "@percentageOfSecondRank": "0.1483403446930494"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Canadians",
+    "@support": "58301",
+    "@types": "Wikidata:Q41710,DBpedia:EthnicGroup",
+    "@surfaceForm": "Canadian",
+    "@offset": "429",
+    "@similarityScore": "0.7802818830132755",
+    "@percentageOfSecondRank": "0.2813741306944268"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"He holds a Canada Research Chair in Machine Learning, and is currently an advisor for the Learning in Machines & Brains program at the Canadian Institute for Advanced Research. Hinton taught a free online course on Neural Networks on the education platform Coursera in 2012. Hinton joined Google in March 2013 when his company, DNNresearch Inc., was acquired.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "He holds a Canada Research Chair in Machine Learning, and is currently an advisor for the Learning in Machines & Brains program at the Canadian Institute for Advanced Research. Hinton taught a free online course on Neural Networks on the education platform Coursera in 2012. Hinton joined Google in March 2013 when his company, DNNresearch Inc., was acquired.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Canada_Research_Chair",
+    "@support": "730",
+    "@types": "",
+    "@surfaceForm": "Canada Research Chair",
+    "@offset": "11",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Machine_learning",
+    "@support": "4600",
+    "@types": "",
+    "@surfaceForm": "Machine Learning",
+    "@offset": "36",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "9.87265799594901E-17"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Intelligence",
+    "@support": "5265",
+    "@types": "",
+    "@surfaceForm": "Brains",
+    "@offset": "113",
+    "@similarityScore": "0.8161217418318482",
+    "@percentageOfSecondRank": "0.22530232466037414"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Canadians",
+    "@support": "58301",
+    "@types": "Wikidata:Q41710,DBpedia:EthnicGroup",
+    "@surfaceForm": "Canadian",
+    "@offset": "135",
+    "@similarityScore": "0.6893222598428205",
+    "@percentageOfSecondRank": "0.4318002301553413"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "177",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "1.9305967210799544E-18"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "Neural Networks",
+    "@offset": "215",
+    "@similarityScore": "0.5531002574142481",
+    "@percentageOfSecondRank": "0.8079904801979142"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Education",
+    "@support": "25474",
+    "@types": "",
+    "@surfaceForm": "education",
+    "@offset": "238",
+    "@similarityScore": "0.9999720248451941",
+    "@percentageOfSecondRank": "1.4926122044315003E-5"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Coursera",
+    "@support": "293",
+    "@types": "Wikidata:Q386724,Schema:WebSite,Schema:CreativeWork,DBpedia:Work,DBpedia:Website",
+    "@surfaceForm": "Coursera",
+    "@offset": "257",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "275",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "1.9305967210799544E-18"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Google",
+    "@support": "36232",
+    "@types": "Wikidata:Q4830453,Wikidata:Q43229,Wikidata:Q24229398,DUL:SocialPerson,DUL:Agent,Schema:Organization,DBpedia:Organisation,DBpedia:Agent,DBpedia:Company",
+    "@surfaceForm": "Google",
+    "@offset": "289",
+    "@similarityScore": "0.9999999940025077",
+    "@percentageOfSecondRank": "3.5933440227695773E-9"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"Hinton joined Google in March 2013 when his company, DNNresearch Inc., was acquired. He is planning to \\\"divide his time between his university research and his work at Google\\\". Hinton's research investigates ways of using neural networks for machine learning, memory, perception and symbol processing.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "Hinton joined Google in March 2013 when his company, DNNresearch Inc., was acquired. He is planning to \"divide his time between his university research and his work at Google\". Hinton's research investigates ways of using neural networks for machine learning, memory, perception and symbol processing.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "0",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "9.968304066471569E-17"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Google",
+    "@support": "36232",
+    "@types": "Wikidata:Q4830453,Wikidata:Q43229,Wikidata:Q24229398,DUL:SocialPerson,DUL:Agent,Schema:Organization,DBpedia:Organisation,DBpedia:Agent,DBpedia:Company",
+    "@surfaceForm": "Google",
+    "@offset": "14",
+    "@similarityScore": "0.9999999197189627",
+    "@percentageOfSecondRank": "6.045990284661309E-8"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Google",
+    "@support": "36232",
+    "@types": "Wikidata:Q4830453,Wikidata:Q43229,Wikidata:Q24229398,DUL:SocialPerson,DUL:Agent,Schema:Organization,DBpedia:Organisation,DBpedia:Agent,DBpedia:Company",
+    "@surfaceForm": "Google",
+    "@offset": "168",
+    "@similarityScore": "0.9999999197189627",
+    "@percentageOfSecondRank": "6.045990284661309E-8"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "177",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "9.968304066471569E-17"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural networks",
+    "@offset": "222",
+    "@similarityScore": "0.9210042584725249",
+    "@percentageOfSecondRank": "0.0857613330485004"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Machine_learning",
+    "@support": "4600",
+    "@types": "",
+    "@surfaceForm": "machine learning",
+    "@offset": "242",
+    "@similarityScore": "0.9999991118324908",
+    "@percentageOfSecondRank": "8.810699495553538E-7"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Memory",
+    "@support": "10685",
+    "@types": "",
+    "@surfaceForm": "memory",
+    "@offset": "260",
+    "@similarityScore": "0.9997553247251704",
+    "@percentageOfSecondRank": "1.432292567822617E-4"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"Hinton's research investigates ways of using neural networks for machine learning, memory, perception and symbol processing. He has authored or co-authored over 200 peer reviewed publications. While Hinton was a professor at Carnegie Mellon University (1982–1987), David E. Rumelhart and Hinton and Ronald J. Williams applied the backpropagation algorithm to multi-layer neural networks.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "Hinton's research investigates ways of using neural networks for machine learning, memory, perception and symbol processing. He has authored or co-authored over 200 peer reviewed publications. While Hinton was a professor at Carnegie Mellon University (1982–1987), David E. Rumelhart and Hinton and Ronald J. Williams applied the backpropagation algorithm to multi-layer neural networks.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "0",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "6.119670749793576E-21"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural networks",
+    "@offset": "45",
+    "@similarityScore": "0.9869698725718876",
+    "@percentageOfSecondRank": "0.013202153165955084"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Machine_learning",
+    "@support": "4600",
+    "@types": "",
+    "@surfaceForm": "machine learning",
+    "@offset": "65",
+    "@similarityScore": "0.999999991240486",
+    "@percentageOfSecondRank": "8.759498940467179E-9"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Memory",
+    "@support": "10685",
+    "@types": "",
+    "@surfaceForm": "memory",
+    "@offset": "83",
+    "@similarityScore": "0.999997946344598",
+    "@percentageOfSecondRank": "9.521004075863626E-7"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Peer_review",
+    "@support": "10298",
+    "@types": "",
+    "@surfaceForm": "peer reviewed",
+    "@offset": "165",
+    "@similarityScore": "0.9984686472298017",
+    "@percentageOfSecondRank": "0.0013935861271372923"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "199",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "6.119670749793576E-21"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Professor",
+    "@support": "21016",
+    "@types": "",
+    "@surfaceForm": "professor",
+    "@offset": "212",
+    "@similarityScore": "0.9999914236055358",
+    "@percentageOfSecondRank": "8.1060460261808E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Carnegie_Mellon_University",
+    "@support": "5374",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "Carnegie Mellon University",
+    "@offset": "225",
+    "@similarityScore": "0.9999999999998863",
+    "@percentageOfSecondRank": "9.722181529553534E-14"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "288",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "6.119670749793576E-21"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Williams_College",
+    "@support": "2731",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "Williams",
+    "@offset": "309",
+    "@similarityScore": "0.9963738461140389",
+    "@percentageOfSecondRank": "0.0032190856473482007"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Backpropagation",
+    "@support": "218",
+    "@types": "",
+    "@surfaceForm": "backpropagation",
+    "@offset": "330",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Algorithm",
+    "@support": "14638",
+    "@types": "",
+    "@surfaceForm": "algorithm",
+    "@offset": "346",
+    "@similarityScore": "0.9999692352190223",
+    "@percentageOfSecondRank": "3.0763973061316774E-5"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural networks",
+    "@offset": "371",
+    "@similarityScore": "0.9869698725718876",
+    "@percentageOfSecondRank": "0.013202153165955084"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"While Hinton was a professor at Carnegie Mellon University (1982–1987), David E. Rumelhart and Hinton and Ronald J. Williams applied the backpropagation algorithm to multi-layer neural networks. Their experiments showed that such networks can learn useful internal representations of data. In an interview of 2018, Hinton said that \\\"David E. Rumelhart came up with the basic idea of backpropagation, so it's his invention.\\\"\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "While Hinton was a professor at Carnegie Mellon University (1982–1987), David E. Rumelhart and Hinton and Ronald J. Williams applied the backpropagation algorithm to multi-layer neural networks. Their experiments showed that such networks can learn useful internal representations of data. In an interview of 2018, Hinton said that \"David E. Rumelhart came up with the basic idea of backpropagation, so it's his invention.\"",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "6",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "7.560965867651594E-21"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Professor",
+    "@support": "21016",
+    "@types": "",
+    "@surfaceForm": "professor",
+    "@offset": "19",
+    "@similarityScore": "0.9999973874748227",
+    "@percentageOfSecondRank": "2.414618278714734E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Carnegie_Mellon_University",
+    "@support": "5374",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "Carnegie Mellon University",
+    "@offset": "32",
+    "@similarityScore": "0.999999999986585",
+    "@percentageOfSecondRank": "1.3339900932003584E-11"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "95",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "7.560965867651594E-21"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Williams_College",
+    "@support": "2731",
+    "@types": "Wikidata:Q43229,Wikidata:Q3918,Wikidata:Q24229398,Wikidata:Q2385804,DUL:SocialPerson,DUL:Agent,Schema:Organization,Schema:EducationalOrganization,Schema:CollegeOrUniversity,DBpedia:Organisation,DBpedia:EducationalInstitution,DBpedia:Agent,DBpedia:University",
+    "@surfaceForm": "Williams",
+    "@offset": "116",
+    "@similarityScore": "0.9661124147291991",
+    "@percentageOfSecondRank": "0.03355614990305848"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Backpropagation",
+    "@support": "218",
+    "@types": "",
+    "@surfaceForm": "backpropagation",
+    "@offset": "137",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Algorithm",
+    "@support": "14638",
+    "@types": "",
+    "@surfaceForm": "algorithm",
+    "@offset": "153",
+    "@similarityScore": "0.9999952296918857",
+    "@percentageOfSecondRank": "4.77031519274148E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural networks",
+    "@offset": "178",
+    "@similarityScore": "0.8375841523009525",
+    "@percentageOfSecondRank": "0.19390988625140054"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Knowledge_representation_and_reasoning",
+    "@support": "532",
+    "@types": "",
+    "@surfaceForm": "internal representations",
+    "@offset": "256",
+    "@similarityScore": "0.9999999999990337",
+    "@percentageOfSecondRank": "9.423472243121516E-13"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "315",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "7.560965867651594E-21"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Backpropagation",
+    "@support": "218",
+    "@types": "",
+    "@surfaceForm": "backpropagation",
+    "@offset": "383",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"In an interview of 2018, Hinton said that \\\"David E. Rumelhart came up with the basic idea of backpropagation, so it's his invention.\\\" Although this work was important in popularizing backpropagation, it was not the first to suggest the approach. Reverse-mode automatic differentiation, of which backpropagation is a special case, was proposed by Seppo Linnainmaa in 1970, and Paul Werbos proposed to use it to train neural networks in 1974.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "In an interview of 2018, Hinton said that \"David E. Rumelhart came up with the basic idea of backpropagation, so it's his invention.\" Although this work was important in popularizing backpropagation, it was not the first to suggest the approach. Reverse-mode automatic differentiation, of which backpropagation is a special case, was proposed by Seppo Linnainmaa in 1970, and Paul Werbos proposed to use it to train neural networks in 1974.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "25",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "2.2527860542392895E-27"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Backpropagation",
+    "@support": "218",
+    "@types": "",
+    "@surfaceForm": "backpropagation",
+    "@offset": "93",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Backpropagation",
+    "@support": "218",
+    "@types": "",
+    "@surfaceForm": "backpropagation",
+    "@offset": "183",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Backpropagation",
+    "@support": "218",
+    "@types": "",
+    "@surfaceForm": "backpropagation",
+    "@offset": "295",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Train",
+    "@support": "6497",
+    "@types": "",
+    "@surfaceForm": "train",
+    "@offset": "410",
+    "@similarityScore": "0.9973393569793935",
+    "@percentageOfSecondRank": "0.0016417865167334472"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural networks",
+    "@offset": "416",
+    "@similarityScore": "0.9999989795974874",
+    "@percentageOfSecondRank": "1.0204035036318865E-6"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"Reverse-mode automatic differentiation, of which backpropagation is a special case, was proposed by Seppo Linnainmaa in 1970, and Paul Werbos proposed to use it to train neural networks in 1974. During the same period, Hinton co-invented Boltzmann machines with David Ackley and Terry Sejnowski. His other contributions to neural network research include distributed representations, time delay neural network, mixtures of experts, Helmholtz machines and Product of Experts.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "Reverse-mode automatic differentiation, of which backpropagation is a special case, was proposed by Seppo Linnainmaa in 1970, and Paul Werbos proposed to use it to train neural networks in 1974. During the same period, Hinton co-invented Boltzmann machines with David Ackley and Terry Sejnowski. His other contributions to neural network research include distributed representations, time delay neural network, mixtures of experts, Helmholtz machines and Product of Experts.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Backpropagation",
+    "@support": "218",
+    "@types": "",
+    "@surfaceForm": "backpropagation",
+    "@offset": "49",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Train",
+    "@support": "6497",
+    "@types": "",
+    "@surfaceForm": "train",
+    "@offset": "164",
+    "@similarityScore": "0.9952246803786324",
+    "@percentageOfSecondRank": "0.003987727918843548"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural networks",
+    "@offset": "170",
+    "@similarityScore": "0.9999972997503127",
+    "@percentageOfSecondRank": "2.700256957677554E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "219",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "2.063038224730577E-36"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural network",
+    "@offset": "323",
+    "@similarityScore": "0.9999990239098441",
+    "@percentageOfSecondRank": "9.760911124937054E-7"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural network",
+    "@offset": "395",
+    "@similarityScore": "0.9999990239098441",
+    "@percentageOfSecondRank": "9.760911124937054E-7"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Hermann_von_Helmholtz",
+    "@support": "751",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Helmholtz",
+    "@offset": "432",
+    "@similarityScore": "0.999998807723131",
+    "@percentageOfSecondRank": "6.358565157521977E-7"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"His other contributions to neural network research include distributed representations, time delay neural network, mixtures of experts, Helmholtz machines and Product of Experts. In 2007 Hinton coauthored an unsupervised learning paper titled Unsupervised learning of image transformations. An accessible introduction to Geoffrey Hinton's research can be found in his articles in Scientific American in September 1992 and October 1993.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "His other contributions to neural network research include distributed representations, time delay neural network, mixtures of experts, Helmholtz machines and Product of Experts. In 2007 Hinton coauthored an unsupervised learning paper titled Unsupervised learning of image transformations. An accessible introduction to Geoffrey Hinton's research can be found in his articles in Scientific American in September 1992 and October 1993.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Artificial_neural_network",
+    "@support": "985",
+    "@types": "",
+    "@surfaceForm": "neural network",
+    "@offset": "27",
+    "@similarityScore": "0.6756539586349846",
+    "@percentageOfSecondRank": "0.48004756875492294"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Artificial_neural_network",
+    "@support": "985",
+    "@types": "",
+    "@surfaceForm": "neural network",
+    "@offset": "99",
+    "@similarityScore": "0.6756539586349846",
+    "@percentageOfSecondRank": "0.48004756875492294"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Hermann_von_Helmholtz",
+    "@support": "751",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Helmholtz",
+    "@offset": "136",
+    "@similarityScore": "0.999738592367723",
+    "@percentageOfSecondRank": "2.5222948899789103E-4"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "187",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "3.982154036970132E-19"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Unsupervised_learning",
+    "@support": "233",
+    "@types": "",
+    "@surfaceForm": "unsupervised learning",
+    "@offset": "208",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Unsupervised_learning",
+    "@support": "233",
+    "@types": "",
+    "@surfaceForm": "Unsupervised learning",
+    "@offset": "243",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Geoffrey Hinton",
+    "@offset": "321",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Scientific_American",
+    "@support": "3153",
+    "@types": "Wikidata:Q737498,Wikidata:Q386724,Wikidata:Q234460,Wikidata:Q1092563,Schema:CreativeWork,DBpedia:WrittenWork,DBpedia:Work,DBpedia:PeriodicalLiterature,DBpedia:AcademicJournal",
+    "@surfaceForm": "Scientific American",
+    "@offset": "380",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   }
+  ]
+ },
+ "{\"confidence\": 0.35, \"support\": 100, \"text\": \"An accessible introduction to Geoffrey Hinton's research can be found in his articles in Scientific American in September 1992 and October 1993. In October and November 2017 respectively, Hinton published two open access research papers on the theme of capsule neural networks, which according to Hinton are \\\"finally something that works well\\\". Notable former PhD students and postdoctoral researchers from his group include Richard Zemel, Brendan Frey, Radford M. Neal, Ruslan Salakhutdinov, Ilya Sutskever, Yann LeCun and Zoubin Ghahramani.\", \"url\": \"http://localhost:2222/rest/annotate\"}": {
+  "@text": "An accessible introduction to Geoffrey Hinton's research can be found in his articles in Scientific American in September 1992 and October 1993. In October and November 2017 respectively, Hinton published two open access research papers on the theme of capsule neural networks, which according to Hinton are \"finally something that works well\". Notable former PhD students and postdoctoral researchers from his group include Richard Zemel, Brendan Frey, Radford M. Neal, Ruslan Salakhutdinov, Ilya Sutskever, Yann LeCun and Zoubin Ghahramani.",
+  "@confidence": "0.35",
+  "@support": "100",
+  "@types": "",
+  "@sparql": "",
+  "@policy": "whitelist",
+  "Resources": [
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Geoffrey Hinton",
+    "@offset": "30",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Scientific_American",
+    "@support": "3153",
+    "@types": "Wikidata:Q737498,Wikidata:Q386724,Wikidata:Q234460,Wikidata:Q1092563,Schema:CreativeWork,DBpedia:WrittenWork,DBpedia:Work,DBpedia:PeriodicalLiterature,DBpedia:AcademicJournal",
+    "@surfaceForm": "Scientific American",
+    "@offset": "89",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "188",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "2.363348243006722E-45"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Open_access",
+    "@support": "4032",
+    "@types": "",
+    "@surfaceForm": "open access",
+    "@offset": "209",
+    "@similarityScore": "0.9999979079654223",
+    "@percentageOfSecondRank": "1.9796996411249794E-6"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Neural_network",
+    "@support": "1302",
+    "@types": "",
+    "@surfaceForm": "neural networks",
+    "@offset": "261",
+    "@similarityScore": "0.9999781096025263",
+    "@percentageOfSecondRank": "2.180559971597489E-5"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Geoffrey_Hinton",
+    "@support": "146",
+    "@types": "Http://xmlns.com/foaf/0.1/Person,Wikidata:Q901,Wikidata:Q729,Wikidata:Q5,Wikidata:Q215627,Wikidata:Q19088,DUL:NaturalPerson,Schema:Person,DBpedia:Species,DBpedia:Person,DBpedia:Eukaryote,DBpedia:Animal,DBpedia:Scientist",
+    "@surfaceForm": "Hinton",
+    "@offset": "297",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "2.363348243006722E-45"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Doctor_of_Philosophy",
+    "@support": "31152",
+    "@types": "",
+    "@surfaceForm": "PhD",
+    "@offset": "360",
+    "@similarityScore": "0.9997475715572609",
+    "@percentageOfSecondRank": "1.6268094612198803E-4"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Postdoctoral_researcher",
+    "@support": "2059",
+    "@types": "",
+    "@surfaceForm": "postdoctoral researchers",
+    "@offset": "377",
+    "@similarityScore": "1.0",
+    "@percentageOfSecondRank": "0.0"
+   },
+   {
+    "@URI": "http://dbpedia.org/resource/Radford_University",
+    "@support": "330",
+    "@types": "",
+    "@surfaceForm": "Radford",
+    "@offset": "454",
+    "@similarityScore": "0.9609223866052399",
+    "@percentageOfSecondRank": "0.037170567824266254"
+   }
+  ]
  }
 }

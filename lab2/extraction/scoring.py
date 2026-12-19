@@ -54,16 +54,36 @@ def map_relation(row, relation_map):
     return row["subject"], target, row["object"]
 
 
-def score_triplets(rows, gold, paragraphs, gold_numbers, relation_map):
+def uri_aliases(gold, uris):
+    """{(paragraph, string in lower case): gold entity} for the strings linked to the URI of a gold
+    entity of that paragraph. uris: {string: URI or NIL}, as linked by Spotlight."""
+    by_uri = {}
+    for e in gold["entities"]:
+        if e["uri"] != NIL:
+            by_uri.setdefault(e["paragraph"], []).append((e["uri"], e["entity"]))
+    aliases = {}
+    for name, uri in uris.items():
+        if uri == NIL:
+            continue
+        for n, pairs in by_uri.items():
+            matches = {entity for gold_uri, entity in pairs if same_uri(uri, gold_uri)}
+            if len(matches) == 1:
+                aliases[(n, name.casefold())] = matches.pop()
+    return aliases
+
+
+def score_triplets(rows, gold, paragraphs, gold_numbers, relation_map, uris=None):
     """Scores of one strategy. Duplicates count once.
 
     Strings are replaced by the gold entity they're a mention of, so "Hinton" or "he" counts as
-    Geoffrey Hinton. Unlabelled: the two entities are linked, in any direction.
+    Geoffrey Hinton. With `uris` ({string: URI or NIL}), a string that isn't a gold mention also
+    counts as the gold entity of the paragraph with the same URI ("Everest Hinton" linked to
+    dbr:Geoffrey_Hinton). Unlabelled: the two entities are linked, in any direction.
     """
     strategies = {r["strategy"] for r in rows}
     if len(strategies) > 1:
         raise ValueError(f"Score one strategy at a time, not {sorted(strategies)}")
-    aliases = gold_aliases(gold)
+    aliases = {**uri_aliases(gold, uris or {}), **gold_aliases(gold)}
     gold_set = {(t["paragraph"], t["subject"], t["relation"], t["object"]) for t in gold["triplets"]}
     predicted, out_of_scope = {}, []
     for row in rows:

@@ -1,0 +1,39 @@
+@prefix dbr: <http://dbpedia.org/resource/> .
+@prefix ex: <http://example.org/> .
+
+dbr:Backpropagation ex:discovererOrInventor ex:David_E._Rumelhart .
+
+dbr:Neural_network ex:partOf dbr:Machine_learning .
+
+dbr:Open_access ex:subclassOf ex:research_papers .
+
+ex:AlexNet ex:discovererOrInventor ex:Alex_Krizhevsky .
+
+ex:Boltzmann_machine ex:discovererOrInventor dbr:Geoffrey_Hinton,
+        ex:Terry_Sejnowski .
+
+ex:Christopher_Longuet-Higgins ex:worksAt dbr:University_of_Edinburgh .
+
+ex:Ilya_Sutskever ex:doctoralAdvisor ex:Richard_Zemel .
+
+ex:Vector_Institute ex:locatedIn dbr:Toronto .
+
+ex:Yann_LeCun ex:awardReceived dbr:Turing_Award .
+
+ex:Yoshua_Bengio ex:awardReceived dbr:Turing_Award .
+
+dbr:Artificial_neural_network ex:subclassOf dbr:Artificial_neural_network ;
+    ex:use dbr:Machine_learning .
+
+dbr:Google ex:subsidiary <http://example.org/DNNresearch_Inc.> .
+
+<http://example.org/DNNresearch_Inc.> ex:partOf dbr:Google .
+
+ex:David_E._Rumelhart ex:educatedAt dbr:Carnegie_Mellon_University .
+
+ex:Richard_Zemel ex:doctoralAdvisor dbr:Geoffrey_Hinton .
+
+dbr:Geoffrey_Hinton ex:bornOn ex:6_December_1947 .
+
+dbr:Machine_learning ex:partOf dbr:Computer_science .
+
