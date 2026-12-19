@@ -59,27 +59,34 @@ def mention_offsets(mention, text):
     return [m.start() for m in re.finditer(rf"(?<!\w){re.escape(mention)}(?!\w)", text)]
 
 
-def pick_link(mention, text, links, occurrence=None):
+def pick_link(mention, text, links, occurrence=None, partial=False):
     """URI of the link that covers exactly the mention, or NIL.
 
-    A link on a part of the mention only ("Toronto" in "University of Toronto") is not a link of
-    the mention. Without `occurrence`, the occurrence with the best score wins.
+    By default, a link on a part of the mention only ("Toronto" in "University of Toronto") is not a
+    link of the mention. With partial=True it is, when no link covers the whole mention: then the
+    link inside the mention with the best score wins ("Hinton" over "Everest" in
+    "Geoffrey Everest Hinton"). Without `occurrence`, the occurrence with the best score wins.
     """
     offsets = mention_offsets(mention, text)
     if occurrence is not None:
         offsets = offsets[occurrence - 1 : occurrence]
     exact = [k for k in links if k["offset"] in offsets and len(k["surface"]) == len(mention)]
+    if not exact and partial:
+        exact = [
+            k for k in links
+            if any(o <= k["offset"] and k["offset"] + len(k["surface"]) <= o + len(mention) for o in offsets)
+        ]
     return max(exact, key=lambda k: k["score"])["uri"] if exact else NIL
 
 
-def link_in_block(client, mention, text, occurrence=None, **params):
+def link_in_block(client, mention, text, occurrence=None, partial=False, **params):
     """Mode 1: Spotlight sees the whole block."""
-    return pick_link(mention, text, client.annotate(text, **params), occurrence)
+    return pick_link(mention, text, client.annotate(text, **params), occurrence, partial)
 
 
-def link_alone(client, mention, **params):
+def link_alone(client, mention, partial=False, **params):
     """Mode 2: Spotlight only sees the mention."""
-    return pick_link(mention, mention, client.annotate(mention, **params))
+    return pick_link(mention, mention, client.annotate(mention, **params), partial=partial)
 
 
 def same_uri(a, b):

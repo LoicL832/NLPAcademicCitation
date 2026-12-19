@@ -1,0 +1,281 @@
+[
+ {
+  "strategy": "paragraph",
+  "block": "P1",
+  "paragraphs": [
+   1
+  ],
+  "subject": "Everest Hinton",
+  "relation": "date of birth",
+  "object": "6 December 1947"
+ },
+ {
+  "strategy": "paragraph",
+  "block": "P2",
+  "paragraphs": [
+   2
+  ],
+  "subject": "AlexNet",
+  "relation": "discoverer or inventor",
+  "object": "Alex Krizhevsky"
+ },
+ {
+  "strategy": "paragraph",
+  "block": "P3",
+  "paragraphs": [
+   3
+  ],
+  "subject": "Christopher Longuet-Higgins",
+  "relation": "employer",
+  "object": "University of Edinburgh"
+ },
+ {
+  "strategy": "paragraph",
+  "block": "P4",
+  "paragraphs": [
+   4
+  ],
+  "subject": "Google",
+  "relation": "subsidiary",
+  "object": "DNNresearch Inc."
+ },
+ {
+  "strategy": "paragraph",
+  "block": "P4",
+  "paragraphs": [
+   4
+  ],
+  "subject": "DNNresearch Inc.",
+  "relation": "parent organization",
+  "object": "Google"
+ },
+ {
+  "strategy": "paragraph",
+  "block": "P5",
+  "paragraphs": [
+   5
+  ],
+  "subject": "neural network",
+  "relation": "use",
+  "object": "machine learning"
+ },
+ {
+  "strategy": "paragraph",
+  "block": "P6",
+  "paragraphs": [
+   6
+  ],
+  "subject": "David E. Rumelhart",
+  "relation": "educated at",
+  "object": "Carnegie Mellon University"
+ },
+ {
+  "strategy": "paragraph",
+  "block": "P7",
+  "paragraphs": [
+   7
+  ],
+  "subject": "Boltzmann machine",
+  "relation": "discoverer or inventor",
+  "object": "Geoffrey Hinton"
+ },
+ {
+  "strategy": "paragraph",
+  "block": "P8",
+  "paragraphs": [
+   8
+  ],
+  "subject": "open access",
+  "relation": "subclass of",
+  "object": "research papers"
+ },
+ {
+  "strategy": "paragraph",
+  "block": "P9",
+  "paragraphs": [
+   9
+  ],
+  "subject": "Ilya Sutskever",
+  "relation": "student of",
+  "object": "Richard Zemel"
+ },
+ {
+  "strategy": "window",
+  "block": "W1",
+  "paragraphs": [
+   1
+  ],
+  "subject": "Everest Hinton",
+  "relation": "date of birth",
+  "object": "6 December 1947"
+ },
+ {
+  "strategy": "window",
+  "block": "W2",
+  "paragraphs": [
+   1,
+   2
+  ],
+  "subject": "Vector Institute",
+  "relation": "headquarters location",
+  "object": "Toronto"
+ },
+ {
+  "strategy": "window",
+  "block": "W3",
+  "paragraphs": [
+   2
+  ],
+  "subject": "Yoshua Bengio",
+  "relation": "award received",
+  "object": "Turing Prize"
+ },
+ {
+  "strategy": "window",
+  "block": "W3",
+  "paragraphs": [
+   2
+  ],
+  "subject": "Yann LeCun",
+  "relation": "award received",
+  "object": "Turing Prize"
+ },
+ {
+  "strategy": "window",
+  "block": "W4",
+  "paragraphs": [
+   2,
+   3
+  ],
+  "subject": "Yoshua Bengio",
+  "relation": "award received",
+  "object": "Turing Prize"
+ },
+ {
+  "strategy": "window",
+  "block": "W4",
+  "paragraphs": [
+   2,
+   3
+  ],
+  "subject": "Yann LeCun",
+  "relation": "award received",
+  "object": "Turing Prize"
+ },
+ {
+  "strategy": "window",
+  "block": "W5",
+  "paragraphs": [
+   3,
+   4
+  ],
+  "subject": "Christopher Longuet-Higgins",
+  "relation": "employer",
+  "object": "University of Edinburgh"
+ },
+ {
+  "strategy": "window",
+  "block": "W6",
+  "paragraphs": [
+   4
+  ],
+  "subject": "Machine Learning",
+  "relation": "part of",
+  "object": "computer science"
+ },
+ {
+  "strategy": "window",
+  "block": "W7",
+  "paragraphs": [
+   4
+  ],
+  "subject": "Neural Networks",
+  "relation": "part of",
+  "object": "Machine Learning"
+ },
+ {
+  "strategy": "window",
+  "block": "W8",
+  "paragraphs": [
+   4,
+   5
+  ],
+  "subject": "neural network",
+  "relation": "use",
+  "object": "machine learning"
+ },
+ {
+  "strategy": "window",
+  "block": "W9",
+  "paragraphs": [
+   5,
+   6
+  ],
+  "subject": "David E. Rumelhart",
+  "relation": "educated at",
+  "object": "Carnegie Mellon University"
+ },
+ {
+  "strategy": "window",
+  "block": "W10",
+  "paragraphs": [
+   6
+  ],
+  "subject": "David E. Rumelhart",
+  "relation": "educated at",
+  "object": "Carnegie Mellon University"
+ },
+ {
+  "strategy": "window",
+  "block": "W11",
+  "paragraphs": [
+   6
+  ],
+  "subject": "backpropagation",
+  "relation": "discoverer or inventor",
+  "object": "David E. Rumelhart"
+ },
+ {
+  "strategy": "window",
+  "block": "W11",
+  "paragraphs": [
+   6
+  ],
+  "subject": "backpropagation",
+  "relation": "discoverer or inventor",
+  "object": "David E. Rumelhart"
+ },
+ {
+  "strategy": "window",
+  "block": "W12",
+  "paragraphs": [
+   6,
+   7
+  ],
+  "subject": "Boltzmann machine",
+  "relation": "discoverer or inventor",
+  "object": "Terry Sejnowski"
+ },
+ {
+  "strategy": "window",
+  "block": "W13",
+  "paragraphs": [
+   7
+  ],
+  "subject": "time delay neural network",
+  "relation": "subclass of",
+  "object": "neural network"
+ },
+ {
+  "strategy": "window",
+  "block": "W14",
+  "paragraphs": [
+   7,
+   8,
+   9
+  ],
+  "subject": "Richard Zemel",
+  "relation": "student of",
+  "object": "Geoffrey Hinton"
+ }
+]

@@ -127,6 +127,21 @@ def test_pick_link_needs_exact_span_and_occurrence():
     assert pick_link("Curie", text, links, occurrence=3) == NIL
 
 
+def test_pick_link_partial():
+    text = "Geoffrey Everest Hinton studied at the University of Edinburgh."
+    links = [{"surface": "Everest", "uri": "mountain", "score": 0.9, "offset": text.index("Everest")},
+             {"surface": "Hinton", "uri": "person", "score": 1.0, "offset": text.index("Hinton")},
+             {"surface": "Edinburgh", "uri": "city", "score": 0.8, "offset": text.index("Edinburgh")}]
+    assert pick_link("Geoffrey Everest Hinton", text, links) == NIL
+    assert pick_link("Geoffrey Everest Hinton", text, links, partial=True) == "person"
+    assert pick_link("University of Edinburgh", text, links, partial=True) == "city"
+    # a link outside the mention never counts
+    assert pick_link("studied", text, links, partial=True) == NIL
+    # an exact link wins over a partial one with a better score
+    exact = links + [{"surface": "Geoffrey Everest Hinton", "uri": "exact", "score": 0.1, "offset": 0}]
+    assert pick_link("Geoffrey Everest Hinton", text, exact, partial=True) == "exact"
+
+
 def test_same_uri():
     assert same_uri(DBR + "King%27s", "https://dbpedia.org/resource/King's")
     assert not same_uri(DBR + "Warsaw", DBR + "Paris")
